@@ -5,7 +5,7 @@
 ## 目录
 
 - `pptx2md_final.py` — 主管线（默认 `--state-dir` = 本目录，缓存/报告都落在这里）
-- `batch.sh` — 遍历 `A07电子商务/*.pptx` 逐课件批处理，日志写 `$HOME/tmp/course-docs/batch.log`
+- `batch.sh` — 遍历 `A07电子商务/*.pptx` 逐课件批处理，日志写 `$HOME/tmp/course-docs/batch.log`（`A07电子商务/` 是消费仓目录约定（脚本默认根 = 仓根/`A07电子商务`）；本仓不含产物与源 PPTX）
 - `fix_md_artifacts.sh` — 清理视觉模型幻觉外链 / 占位说明（批处理后必跑；调用 `md_sanitize.strip_external_images()`，跳过两份手写 md）
 - `md_pages.py` — 页标题解析与围栏行迭代共用模块（`## page N`、旧记法 `## 第 N 页` 检测、`iter_pages()`、`iter_fenced_lines()`；stdlib only）
 - `migrate_page_notation.py` — 把旧页标题 `## 第 N 页` 批量迁移为 `## page N`（默认 dry-run，`--apply` 写回，幂等，跳过围栏代码块）
@@ -90,4 +90,4 @@ python3 tools/pptx2md/link_exam_pages.py A07电子商务 --apply
 - **图片行不进文本模型输入**：8b 会丢占位符/搬动位置/编造路径 → `split_images()` 抽图、`reinsert_images()` 锚点回插；护栏（`validate_struct_output()` / `validate_outline()`）不过关回退原文且不写缓存，有失败/拒绝时脚本 exit 1。
 - **`RapidOCR` 1.4.4 的 `LoadImage` 对透明通道/调色板不可靠**：RGBA 在非透明区均值 >0 时整幅反相（透明底黑字图 → 0 检出）、P 模式把调色板索引当灰度 → `ocr_input_bytes()` 先把 RGBA/LA/P 合成白底 RGB PNG 再送检（其他模式原样返回不重编码），压缩图与 OCR 共用 `flatten_to_rgb()`；改 OCR 输入或引擎必须升 `OCR_CACHE_VERSION`。
 - **`md_links.py` 解析边界**：支持嵌套/转义 alt、引用式定义、HTML `<img src>`；未定义引用 `![x][nope]`、围栏代码块（闭合围栏不得带 info string）、行内代码、前面带奇数反斜杠的 `![` 不计为引用；`http(s)://`、`//`、`data:` 统一算外链。
-- **方案对照已做**（2026-12-24，234 图五臂：PP-OCRv5 / PaddleOCR-VL 1.8 / docling / MinerU / marker 均不替换本管线，见 ADR-0001）；源 PPTX 是否删除待用户决定。
+- **方案对照已做**（2026-12-24，234 图五臂：PP-OCRv5 / PaddleOCR-VL 1.8 / docling / MinerU / marker 均不替换本管线，见 ADR-0001）；源 PPTX 不入本仓（`.gitignore` 排除）。

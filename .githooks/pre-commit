@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# course-docs 提交闸门：产物验收（图片链接/外链）+ staged 不得含 .pptx / .pi/
+# 启用方式（仓库本地配置，克隆后跑一次）：git config core.hooksPath .githooks
+set -u
+top=$(git rev-parse --show-toplevel 2>/dev/null || pwd)
+bash "$top/scripts/check.sh" "$top"

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+
+# pi-fabric 本地运行态（cache / mesh state）
+.pi/
+
+# 源 PPTX 仅作转换与工具对比输入，确认工具对比完成后再决定是否入库/删除
+*.pptx
+*.tmp
+
+# matt 流程工作区：spec / tickets / retro 清单只在本机（docs/agents/issue-tracker.md）
+.scratch/

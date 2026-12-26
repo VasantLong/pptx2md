@@ -1,0 +1,54 @@
+total 234 todo 234
+/home/vasant/.cache/uv/archive-v0/_eP_epdaF8rOv6xo/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-DocLayoutV4', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/vasant/.paddlex/official_models/PP-DocLayoutV4`.[0m
+[32mCreating model: ('PaddleOCR-VL-1.8-0.9B', None, None)[0m
+init sec 1.1
+[5/234] 0ab3df0748 sec=2.55 blocks=1 elapsed=30s eta=1353s
+[10/234] e2cbf7c9d2 sec=2.75 blocks=2 elapsed=59s eta=1329s
+[15/234] 198d58f783 sec=2.58 blocks=4 elapsed=90s eta=1314s
+[20/234] 020117c762 sec=3.19 blocks=4 elapsed=121s eta=1293s
+[25/234] 32724893fa sec=2.8 blocks=1 elapsed=135s eta=1126s
+[30/234] d919d22f39 sec=2.65 blocks=2 elapsed=164s eta=1113s
+[35/234] 9a81494032 sec=2.77 blocks=1 elapsed=212s eta=1206s
+[40/234] f4dc04f212 sec=7.42 blocks=1 elapsed=247s eta=1196s
+[45/234] fb3a79997c sec=2.81 blocks=1 elapsed=276s eta=1161s
+[50/234] ff20a3438b sec=18.78 blocks=1 elapsed=307s eta=1130s
+[55/234] f0e182c88b sec=3.1 blocks=1 elapsed=328s eta=1068s
+[60/234] a036bb0ef5 sec=2.79 blocks=1 elapsed=376s eta=1090s
+[65/234] 1ee2319e8e sec=2.86 blocks=2 elapsed=390s eta=1013s
+[70/234] 5e4109fa2c sec=3.13 blocks=6 elapsed=406s eta=950s
+[75/234] 6b1ffe70ae sec=3.02 blocks=1 elapsed=422s eta=894s
+[80/234] 9d35d4bd88 sec=2.84 blocks=2 elapsed=435s eta=838s
+[85/234] 4d5acc3300 sec=3.01 blocks=6 elapsed=465s eta=816s
+[90/234] ee4e6fa64c sec=2.9 blocks=3 elapsed=480s eta=768s
+[95/234] a0f6e39672 sec=3.27 blocks=5 elapsed=496s eta=726s
+[100/234] 3592225c1b sec=2.81 blocks=4 elapsed=512s eta=685s
+[105/234] 37e9e54a18 sec=4.01 blocks=10 elapsed=528s eta=649s
+[110/234] d185145e04 sec=2.51 blocks=1 elapsed=542s eta=611s
+[115/234] 895339999d sec=3.04 blocks=8 elapsed=573s eta=593s
+[120/234] 06a0fb8079 sec=76.74 blocks=3 elapsed=660s eta=627s
+[125/234] bdfa22baed sec=18.52 blocks=1 elapsed=690s eta=602s
+[130/234] 4970853398 sec=18.41 blocks=2 elapsed=719s eta=575s
+[135/234] a2222d4cd0 sec=18.69 blocks=14 elapsed=765s eta=561s
+[140/234] 315fe8adc4 sec=2.96 blocks=6 elapsed=780s eta=524s
+[145/234] a55df9c433 sec=3.14 blocks=9 elapsed=796s eta=488s
+[150/234] 4ad36fdc87 sec=3.44 blocks=19 elapsed=812s eta=455s
+[155/234] b3eebbd4d3 sec=3.17 blocks=2 elapsed=828s eta=422s
+[160/234] b9f3758924 sec=2.88 blocks=6 elapsed=843s eta=390s
+[165/234] 62164711d1 sec=3.3 blocks=17 elapsed=875s eta=366s
+[170/234] d211571ca2 sec=3.06 blocks=10 elapsed=893s eta=336s
+[175/234] 48b681d610 sec=2.61 blocks=3 elapsed=911s eta=307s
+[180/234] aa35ba2e16 sec=18.69 blocks=4 elapsed=959s eta=288s
+[185/234] 9aa2f624bb sec=2.93 blocks=4 elapsed=974s eta=258s
+[190/234] fb564d4a55 sec=2.95 blocks=7 elapsed=1005s eta=233s
+[195/234] 83df7d7c58 sec=3.06 blocks=3 elapsed=1020s eta=204s
+[200/234] 3ed977ecb4 sec=2.72 blocks=3 elapsed=1034s eta=176s
+[205/234] eeaad937dc sec=19.8 blocks=4 elapsed=1067s eta=151s
+[210/234] 4bbe26470e sec=2.75 blocks=7 elapsed=1082s eta=124s
+[215/234] 15dfaffdb9 sec=2.94 blocks=3 elapsed=1098s eta=97s
+[220/234] 5deed3404f sec=2.64 blocks=5 elapsed=1112s eta=71s
+[225/234] 3d98d0b9fa sec=3.12 blocks=7 elapsed=1126s eta=45s
+[230/234] 8537aafb5a sec=2.98 blocks=8 elapsed=1141s eta=20s
+DONE 234

@@ -1,0 +1,71 @@
+=== 18:00:13 START 第二章 电子商务模式.pptx
+OCR: 113 imgs, new=0
+VL: 2 images -> qwen3-vl:8b-instruct-q4_K_M @ http://127.0.0.1:11434 (workers=2)
+  VL 2/2 elapsed=31s
+{"slides": 110, "md_kb": 58.9, "imgs": 107, "imgs_kb": 5142, "kept": 108, "dropped": 5, "vl": 88, "vl_failed": 0}
+=== 18:00:48 END   第二章 电子商务模式.pptx
+=== 18:00:48 START 第二章 网络营销-1.pptx
+OCR: 102 imgs, new=0
+VL: 1 images -> qwen3-vl:8b-instruct-q4_K_M @ http://127.0.0.1:11434 (workers=2)
+  VL 1/1 elapsed=22s
+{"slides": 102, "md_kb": 94.1, "imgs": 99, "imgs_kb": 5105, "kept": 99, "dropped": 3, "vl": 60, "vl_failed": 0}
+=== 18:01:17 END   第二章 网络营销-1.pptx
+=== 18:01:17 START 第二章 网络营销-2.pptx
+OCR: 56 imgs, new=0
+{"slides": 57, "md_kb": 25.2, "imgs": 51, "imgs_kb": 2592, "kept": 53, "dropped": 3, "vl": 27, "vl_failed": 0}
+=== 18:01:21 END   第二章 网络营销-2.pptx
+=== 18:01:21 START 第二章 网络营销-3.pptx
+OCR: 36 imgs, new=0
+{"slides": 48, "md_kb": 24.3, "imgs": 35, "imgs_kb": 1753, "kept": 35, "dropped": 1, "vl": 26, "vl_failed": 0}
+=== 18:01:24 END   第二章 网络营销-3.pptx
+=== 18:01:24 START 第二章 网络营销-4.pptx
+OCR: 36 imgs, new=0
+{"slides": 45, "md_kb": 22.2, "imgs": 35, "imgs_kb": 2178, "kept": 35, "dropped": 1, "vl": 15, "vl_failed": 0}
+=== 18:01:26 END   第二章 网络营销-4.pptx
+=== 18:01:26 START 第二章 网络营销-5.pptx
+OCR: 94 imgs, new=0
+{"slides": 99, "md_kb": 53.4, "imgs": 92, "imgs_kb": 4999, "kept": 93, "dropped": 1, "vl": 67, "vl_failed": 0}
+=== 18:01:30 END   第二章 网络营销-5.pptx
+=== 18:01:30 START 第二章 网络营销-6.pptx
+OCR: 60 imgs, new=0
+{"slides": 67, "md_kb": 33.1, "imgs": 59, "imgs_kb": 3730, "kept": 59, "dropped": 1, "vl": 41, "vl_failed": 0}
+=== 18:01:33 END   第二章 网络营销-6.pptx
+=== 18:01:33 START 第二章 网络营销-7.pptx
+OCR: 33 imgs, new=0
+{"slides": 50, "md_kb": 19.9, "imgs": 32, "imgs_kb": 1727, "kept": 32, "dropped": 1, "vl": 23, "vl_failed": 0}
+=== 18:01:34 END   第二章 网络营销-7.pptx
+=== 18:01:34 START 第二章 网络营销-8.pptx
+OCR: 98 imgs, new=0
+{"slides": 105, "md_kb": 49.7, "imgs": 95, "imgs_kb": 5599, "kept": 97, "dropped": 1, "vl": 67, "vl_failed": 0}
+=== 18:01:38 END   第二章 网络营销-8.pptx
+=== 18:01:38 START 第三章 新商业-微信&微博营销.pptx
+OCR: 112 imgs, new=0
+{"slides": 108, "md_kb": 70.6, "imgs": 110, "imgs_kb": 6353, "kept": 110, "dropped": 2, "vl": 85, "vl_failed": 0}
+=== 18:01:42 END   第三章 新商业-微信&微博营销.pptx
+=== 18:01:42 START 第四章 新技术与传统产业.pptx
+OCR: 79 imgs, new=0
+VL: 1 images -> qwen3-vl:8b-instruct-q4_K_M @ http://127.0.0.1:11434 (workers=2)
+  VL 1/1 elapsed=19s
+{"slides": 79, "md_kb": 41.2, "imgs": 78, "imgs_kb": 4091, "kept": 78, "dropped": 1, "vl": 67, "vl_failed": 0}
+=== 18:02:03 END   第四章 新技术与传统产业.pptx
+=== 18:02:03 START 第五章 跨境电子商务-1.pptx
+OCR: 96 imgs, new=0
+{"slides": 97, "md_kb": 80.8, "imgs": 95, "imgs_kb": 7546, "kept": 95, "dropped": 1, "vl": 52, "vl_failed": 0}
+=== 18:02:06 END   第五章 跨境电子商务-1.pptx
+=== 18:02:06 START 第五章 跨境电子商务-2.pptx
+OCR: 72 imgs, new=0
+VL: 1 images -> qwen3-vl:8b-instruct-q4_K_M @ http://127.0.0.1:11434 (workers=2)
+  VL 1/1 elapsed=10s
+{"slides": 73, "md_kb": 60.3, "imgs": 71, "imgs_kb": 5801, "kept": 71, "dropped": 1, "vl": 43, "vl_failed": 0}
+=== 18:02:18 END   第五章 跨境电子商务-2.pptx
+=== 18:02:18 START 第五章 跨境电子商务-3.pptx
+OCR: 41 imgs, new=0
+{"slides": 42, "md_kb": 25.7, "imgs": 40, "imgs_kb": 2542, "kept": 40, "dropped": 1, "vl": 18, "vl_failed": 0}
+=== 18:02:20 END   第五章 跨境电子商务-3.pptx
+=== 18:02:20 START 第一章 电子商务安全.pptx
+OCR: 137 imgs, new=0
+VL: 1 images -> qwen3-vl:8b-instruct-q4_K_M @ http://127.0.0.1:11434 (workers=2)
+  VL 1/1 elapsed=10s
+{"slides": 130, "md_kb": 59.1, "imgs": 97, "imgs_kb": 2148, "kept": 99, "dropped": 38, "vl": 34, "vl_failed": 0}
+=== 18:02:32 END   第一章 电子商务安全.pptx
+=== 18:02:32 BATCH DONE

@@ -1,0 +1,7 @@
+{
+  "venvPath": "tools/pptx2md",
+  "venv": ".venv",
+  "pythonVersion": "3.11",
+  "include": ["tools"],
+  "exclude": ["**/.venv", "A07电子商务", "**/__pycache__"]
+}

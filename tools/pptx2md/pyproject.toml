@@ -1,0 +1,11 @@
+[project]
+name = "pptx2md"
+version = "0.1.0"
+description = "课件 PPTX -> 带图 Markdown（RapidOCR + Ollama qwen3-vl）"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "rapidocr-onnxruntime==1.4.4",
+    "python-pptx==1.0.2",
+    "pillow==13.0.0",
+    "numpy==2.4.6",
+]

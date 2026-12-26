@@ -1,0 +1,330 @@
+{
+ "manifest": {
+  "samples": [
+   {
+    "stem": "第一章 电子商务安全",
+    "slides": 130
+   },
+   {
+    "stem": "第二章 网络营销-1",
+    "slides": 102
+   }
+  ],
+  "unique_images": 234
+ },
+ "engines": {
+  "ppocrv5_mobile": {
+   "meta": {
+    "engine": "paddleocr",
+    "variant": "mobile",
+    "models": [
+     "PP-OCRv5_mobile_det",
+     "PP-OCRv5_mobile_rec"
+    ],
+    "version": "3.8.0",
+    "created": "2026-12-24 11:35:33"
+   },
+   "stats": {
+    "coverage": {
+     "images": 234,
+     "of": 234
+    },
+    "seconds": {
+     "total": 1061.3,
+     "mean": 4.536,
+     "median": 2.887,
+     "p90": 8.004,
+     "n": 234
+    },
+    "lines": {
+     "raw": 5748,
+     "clean": 1317,
+     "removed_ratio": 0.771
+    },
+    "noise": {
+     "frag_ratio": 0.253,
+     "lowconf_ratio": 0.231,
+     "avg_score": 0.815
+    },
+    "effect": {
+     "kept": 190,
+     "dropped": 49,
+     "ocr_chars_mean": 106.5,
+     "ocr_chars_total": 20240,
+     "need_vl_images": 63,
+     "need_vl_pages": 59,
+     "need_vl_occurrences": 63,
+     "need_vl_struct_images": 36,
+     "need_vl_struct_pages": 35
+    },
+    "per_stem": {
+     "第一章 电子商务安全": {
+      "kept": 92,
+      "dropped": 45,
+      "vl_occurrences": 21,
+      "vl_pages": 17,
+      "vl_images": 21
+     },
+     "第二章 网络营销-1": {
+      "kept": 98,
+      "dropped": 4,
+      "vl_occurrences": 42,
+      "vl_pages": 42,
+      "vl_images": 42
+     }
+    },
+    "vs_ref": {
+     "cer_mean": 0.198,
+     "identical_frac": 0.333,
+     "n": 234
+    },
+    "vs_vl": {
+     "cer_mean": 0.466,
+     "n": 52
+    }
+   }
+  },
+  "ppocrv5_server": {
+   "meta": {
+    "engine": "paddleocr",
+    "variant": "server",
+    "models": [
+     "PP-OCRv5_mobile_det",
+     "PP-OCRv5_server_rec"
+    ],
+    "version": "3.8.0",
+    "created": "2026-12-24 11:35:27"
+   },
+   "stats": {
+    "coverage": {
+     "images": 234,
+     "of": 234
+    },
+    "seconds": {
+     "total": 1094.7,
+     "mean": 4.678,
+     "median": 2.979,
+     "p90": 8.244,
+     "n": 234
+    },
+    "lines": {
+     "raw": 5773,
+     "clean": 1310,
+     "removed_ratio": 0.773
+    },
+    "noise": {
+     "frag_ratio": 0.242,
+     "lowconf_ratio": 0.205,
+     "avg_score": 0.832
+    },
+    "effect": {
+     "kept": 192,
+     "dropped": 47,
+     "ocr_chars_mean": 105.6,
+     "ocr_chars_total": 20276,
+     "need_vl_images": 53,
+     "need_vl_pages": 48,
+     "need_vl_occurrences": 53,
+     "need_vl_struct_images": 31,
+     "need_vl_struct_pages": 30
+    },
+    "per_stem": {
+     "第一章 电子商务安全": {
+      "kept": 94,
+      "dropped": 43,
+      "vl_occurrences": 20,
+      "vl_pages": 16,
+      "vl_images": 20
+     },
+     "第二章 网络营销-1": {
+      "kept": 98,
+      "dropped": 4,
+      "vl_occurrences": 33,
+      "vl_pages": 32,
+      "vl_images": 33
+     }
+    },
+    "vs_ref": {
+     "cer_mean": 0.184,
+     "identical_frac": 0.389,
+     "n": 234
+    },
+    "vs_vl": {
+     "cer_mean": 0.448,
+     "n": 52
+    }
+   }
+  },
+  "rapidocr": {
+   "meta": {
+    "engine": "rapidocr_onnxruntime",
+    "models": [
+     "ch_PP-OCRv4_det_infer",
+     "ch_PP-OCRv4_rec_infer",
+     "ch_ppocr_mobile_v2.0_cls"
+    ],
+    "version": "1.4.4",
+    "workers": 4,
+    "created": "2026-12-24 11:03:49"
+   },
+   "stats": {
+    "coverage": {
+     "images": 234,
+     "of": 234
+    },
+    "seconds": {
+     "total": 1055.6,
+     "mean": 4.511,
+     "median": 3.982,
+     "p90": 8.294,
+     "n": 234
+    },
+    "lines": {
+     "raw": 3760,
+     "clean": 1202,
+     "removed_ratio": 0.68
+    },
+    "noise": {
+     "frag_ratio": 0.292,
+     "lowconf_ratio": 0.178,
+     "avg_score": 0.873
+    },
+    "effect": {
+     "kept": 189,
+     "dropped": 50,
+     "ocr_chars_mean": 90.6,
+     "ocr_chars_total": 17120,
+     "need_vl_images": 52,
+     "need_vl_pages": 49,
+     "need_vl_occurrences": 53,
+     "need_vl_struct_images": 45,
+     "need_vl_struct_pages": 44
+    },
+    "per_stem": {
+     "第一章 电子商务安全": {
+      "kept": 98,
+      "dropped": 39,
+      "vl_occurrences": 24,
+      "vl_pages": 21,
+      "vl_images": 23
+     },
+     "第二章 网络营销-1": {
+      "kept": 91,
+      "dropped": 11,
+      "vl_occurrences": 29,
+      "vl_pages": 28,
+      "vl_images": 29
+     }
+    },
+    "vs_vl": {
+     "cer_mean": 0.546,
+     "n": 52
+    }
+   },
+   "parity": {
+    "第一章 电子商务安全": {
+     "report": {
+      "kept": 98,
+      "dropped": 39,
+      "vl_flagged": 24,
+      "vl_sent": 0
+     },
+     "bench": {
+      "kept": 98,
+      "dropped": 39,
+      "vl_occurrences": 24,
+      "vl_pages": 21,
+      "vl_images": 23
+     }
+    },
+    "第二章 网络营销-1": {
+     "report": {
+      "kept": 91,
+      "dropped": 11,
+      "vl_flagged": 29,
+      "vl_sent": 29
+     },
+     "bench": {
+      "kept": 91,
+      "dropped": 11,
+      "vl_occurrences": 29,
+      "vl_pages": 28,
+      "vl_images": 29
+     }
+    }
+   }
+  },
+  "rapidocr_alpha": {
+   "meta": {
+    "engine": "rapidocr_onnxruntime+alpha_composite",
+    "models": [
+     "ch_PP-OCRv4_det_infer",
+     "ch_PP-OCRv4_rec_infer",
+     "ch_ppocr_mobile_v2.0_cls"
+    ],
+    "version": "1.4.4",
+    "workers": 4,
+    "created": "2026-12-24 11:57:32"
+   },
+   "stats": {
+    "coverage": {
+     "images": 234,
+     "of": 234
+    },
+    "seconds": {
+     "total": 1222.9,
+     "mean": 5.226,
+     "median": 4.684,
+     "p90": 8.928,
+     "n": 234
+    },
+    "lines": {
+     "raw": 2643,
+     "clean": 1331,
+     "removed_ratio": 0.496
+    },
+    "noise": {
+     "frag_ratio": 0.24,
+     "lowconf_ratio": 0.147,
+     "avg_score": 0.882
+    },
+    "effect": {
+     "kept": 197,
+     "dropped": 42,
+     "ocr_chars_mean": 104.3,
+     "ocr_chars_total": 20553,
+     "need_vl_images": 45,
+     "need_vl_pages": 42,
+     "need_vl_occurrences": 46,
+     "need_vl_struct_images": 37,
+     "need_vl_struct_pages": 37
+    },
+    "per_stem": {
+     "第一章 电子商务安全": {
+      "kept": 98,
+      "dropped": 39,
+      "vl_occurrences": 24,
+      "vl_pages": 21,
+      "vl_images": 23
+     },
+     "第二章 网络营销-1": {
+      "kept": 99,
+      "dropped": 3,
+      "vl_occurrences": 22,
+      "vl_pages": 21,
+      "vl_images": 22
+     }
+    },
+    "vs_ref": {
+     "cer_mean": 0.112,
+     "identical_frac": 0.692,
+     "n": 234
+    },
+    "vs_vl": {
+     "cer_mean": 0.449,
+     "n": 52
+    }
+   }
+  }
+ }
+}

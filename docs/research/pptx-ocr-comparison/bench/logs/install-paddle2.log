@@ -1,0 +1,8 @@
+Downloading networkx (2.0MiB)
+Downloading paddlepaddle (185.8MiB)
+ Downloaded networkx
+ Downloaded paddlepaddle
+Installed 71 packages in 812ms
+/home/vasant/.cache/uv/archive-v0/KGiO9_GR1RdneHJF/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+paddle 3.3.1

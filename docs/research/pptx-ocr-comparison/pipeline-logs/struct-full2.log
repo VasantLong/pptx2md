@@ -1,0 +1,21 @@
+OUTLINE 缓存版本不符（/home/vasant/projects/personal/course-docs/tools/pptx2md/outline_cache.json）：整份作废重算
+[1/15] 第一章 电子商务安全.md {"struct": {"pages": 130, "structured": 6, "cached": 0, "already": 119, "rejected": 4, "failed": 1, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"too_short": 1, "number_lost": 3}, "errors": ["page 2: RuntimeError: qwen chat failed: RuntimeError: empty response done_reason=stop"]}, "outline": "ok"}
+[2/15] 第三章 新商业-微信&微博营销.md {"struct": {"pages": 108, "structured": 3, "cached": 0, "already": 102, "rejected": 3, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 3}, "errors": []}, "outline": "ok"}
+[3/15] 第二章 电子商务模式.md {"struct": {"pages": 110, "structured": 1, "cached": 1, "already": 101, "rejected": 7, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 7}, "errors": []}, "outline": "ok"}
+[4/15] 第二章 网络营销-1.md {"struct": {"pages": 102, "structured": 4, "cached": 0, "already": 82, "rejected": 15, "failed": 1, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"too_short": 6, "number_lost": 9}, "errors": ["page 2: RuntimeError: qwen chat failed: RuntimeError: empty response done_reason=stop"]}, "outline": "ok"}
+[5/15] 第二章 网络营销-2.md {"struct": {"pages": 57, "structured": 6, "cached": 0, "already": 48, "rejected": 3, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 2, "too_short": 1}, "errors": []}, "outline": "ok"}
+[6/15] 第二章 网络营销-3.md {"struct": {"pages": 48, "structured": 6, "cached": 0, "already": 37, "rejected": 5, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 5}, "errors": []}, "outline": "ok"}
+[7/15] 第二章 网络营销-4.md {"struct": {"pages": 45, "structured": 2, "cached": 0, "already": 38, "rejected": 5, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 5}, "errors": []}, "outline": "rejected:page_gap:3!=2"}
+[8/15] 第二章 网络营销-5.md {"struct": {"pages": 99, "structured": 1, "cached": 0, "already": 94, "rejected": 4, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 4}, "errors": []}, "outline": "ok"}
+[9/15] 第二章 网络营销-6.md {"struct": {"pages": 67, "structured": 0, "cached": 0, "already": 54, "rejected": 13, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 13}, "errors": []}, "outline": "rejected:subpage_out_of_parent:2-3"}
+[10/15] 第二章 网络营销-7.md {"struct": {"pages": 50, "structured": 5, "cached": 0, "already": 40, "rejected": 6, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 6}, "errors": []}, "outline": "rejected:subpage_out_of_parent:47-48"}
+[11/15] 第二章 网络营销-8.md {"struct": {"pages": 105, "structured": 5, "cached": 0, "already": 89, "rejected": 11, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 11}, "errors": []}, "outline": "ok"}
+[12/15] 第五章 跨境电子商务-1.md {"struct": {"pages": 97, "structured": 1, "cached": 0, "already": 82, "rejected": 13, "failed": 1, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 13}, "errors": ["page 2: RuntimeError: qwen chat failed: RuntimeError: empty response done_reason=stop"]}, "outline": "ok"}
+[13/15] 第五章 跨境电子商务-2.md {"struct": {"pages": 73, "structured": 1, "cached": 0, "already": 61, "rejected": 11, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 10, "mermaid_dropped": 1}, "errors": []}, "outline": "rejected:subpage_out_of_parent:17-24"}
+[14/15] 第五章 跨境电子商务-3.md {"struct": {"pages": 42, "structured": 0, "cached": 0, "already": 40, "rejected": 2, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 2}, "errors": []}, "outline": "ok"}
+[15/15] 第四章 新技术与传统产业.md {"struct": {"pages": 79, "structured": 1, "cached": 0, "already": 74, "rejected": 4, "failed": 0, "skipped_image_only": 0, "skipped_empty": 0, "reject_reasons": {"number_lost": 2, "too_short": 2}, "errors": []}, "outline": "ok"}
+✘ 第二章 网络营销-4.md 大纲：rejected:page_gap:3!=2
+✘ 第二章 网络营销-6.md 大纲：rejected:subpage_out_of_parent:2-3
+✘ 第二章 网络营销-7.md 大纲：rejected:subpage_out_of_parent:47-48
+✘ 第五章 跨境电子商务-2.md 大纲：rejected:subpage_out_of_parent:17-24
+✘ 有 7 处失败/拒绝（详见上方 stats）

@@ -1,0 +1,8 @@
+# prettier 忽略清单（VSCode formatOnSave 走 Prettier 时会重排 Markdown 表格/列表/标题空行、改坏 mermaid，故全仓 md 排除）
+
+# 课件转换产物与复习资料：表格、mermaid、图片行均为人工/管线排版，禁止 Prettier 重排
+*.md
+
+# 机器生成的缓存与报告（改格式无意义且会造成大 diff）
+tools/pptx2md/*_cache.json
+tools/pptx2md/reports/

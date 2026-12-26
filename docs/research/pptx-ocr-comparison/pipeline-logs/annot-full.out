@@ -1,0 +1,23 @@
+{
+  "elapsed_sec": 48.3,
+  "zhenti": {
+    "questions": 133,
+    "batches": 12,
+    "cached_batches": 0,
+    "rejected_batches": 1,
+    "failed_batches": 0,
+    "tagged": 121,
+    "errors": [
+      "判断题 1-12: parsed 11/12"
+    ]
+  },
+  "scope": {
+    "items": 11,
+    "ok": 11,
+    "cached": 0,
+    "rejected": 0,
+    "failed": 0,
+    "no_hits": 4,
+    "errors": []
+  }
+}

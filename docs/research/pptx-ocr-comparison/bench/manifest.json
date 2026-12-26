@@ -1,0 +1,4994 @@
+{
+ "samples": [
+  {
+   "stem": "第一章 电子商务安全",
+   "pptx": "/home/vasant/projects/personal/course-docs/A07电子商务/第一章 电子商务安全.pptx",
+   "slides": 130,
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 1,
+     "key": "s001_1",
+     "slide_chars": 38
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 3,
+     "key": "s003_1",
+     "slide_chars": 53
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 3,
+     "key": "s003_2",
+     "slide_chars": 53
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 4,
+     "key": "s004_1",
+     "slide_chars": 65
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 4,
+     "key": "s004_2",
+     "slide_chars": 65
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 5,
+     "key": "s005_1",
+     "slide_chars": 191
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 5,
+     "key": "s005_2",
+     "slide_chars": 191
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 6,
+     "key": "s006_1",
+     "slide_chars": 57
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 6,
+     "key": "s006_2",
+     "slide_chars": 57
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 7,
+     "key": "s007_1",
+     "slide_chars": 10
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 7,
+     "key": "s007_2",
+     "slide_chars": 10
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 7,
+     "key": "s007_3",
+     "slide_chars": 10
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 7,
+     "key": "s007_4",
+     "slide_chars": 10
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 8,
+     "key": "s008_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 8,
+     "key": "s008_2",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 9,
+     "key": "s009_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 10,
+     "key": "s010_1",
+     "slide_chars": 14
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 11,
+     "key": "s011_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 12,
+     "key": "s012_1",
+     "slide_chars": 23
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 13,
+     "key": "s013_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 14,
+     "key": "s014_1",
+     "slide_chars": 41
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 15,
+     "key": "s015_1",
+     "slide_chars": 114
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 15,
+     "key": "s015_2",
+     "slide_chars": 114
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 16,
+     "key": "s016_1",
+     "slide_chars": 142
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 19,
+     "key": "s019_1",
+     "slide_chars": 137
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 20,
+     "key": "s020_1",
+     "slide_chars": 175
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 21,
+     "key": "s021_1",
+     "slide_chars": 80
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 22,
+     "key": "s022_1",
+     "slide_chars": 112
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 23,
+     "key": "s023_1",
+     "slide_chars": 66
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 24,
+     "key": "s024_1",
+     "slide_chars": 162
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 25,
+     "key": "s025_1",
+     "slide_chars": 136
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 27,
+     "key": "s027_1",
+     "slide_chars": 165
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 30,
+     "key": "s030_1",
+     "slide_chars": 138
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 31,
+     "key": "s031_1",
+     "slide_chars": 93
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 32,
+     "key": "s032_1",
+     "slide_chars": 94
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 32,
+     "key": "s032_2",
+     "slide_chars": 94
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 34,
+     "key": "s034_1",
+     "slide_chars": 101
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 34,
+     "key": "s034_2",
+     "slide_chars": 101
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 34,
+     "key": "s034_3",
+     "slide_chars": 101
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 35,
+     "key": "s035_1",
+     "slide_chars": 143
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 36,
+     "key": "s036_1",
+     "slide_chars": 192
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 37,
+     "key": "s037_1",
+     "slide_chars": 3
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 38,
+     "key": "s038_1",
+     "slide_chars": 107
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 38,
+     "key": "s038_2",
+     "slide_chars": 107
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 39,
+     "key": "s039_1",
+     "slide_chars": 87
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 40,
+     "key": "s040_1",
+     "slide_chars": 84
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 41,
+     "key": "s041_1",
+     "slide_chars": 6
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 42,
+     "key": "s042_1",
+     "slide_chars": 6
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 43,
+     "key": "s043_1",
+     "slide_chars": 6
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 43,
+     "key": "s043_2",
+     "slide_chars": 6
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 44,
+     "key": "s044_1",
+     "slide_chars": 14
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 44,
+     "key": "s044_2",
+     "slide_chars": 14
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 45,
+     "key": "s045_1",
+     "slide_chars": 13
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 46,
+     "key": "s046_1",
+     "slide_chars": 6
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 47,
+     "key": "s047_1",
+     "slide_chars": 34
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 48,
+     "key": "s048_1",
+     "slide_chars": 8
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 49,
+     "key": "s049_1",
+     "slide_chars": 8
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 49,
+     "key": "s049_2",
+     "slide_chars": 8
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 50,
+     "key": "s050_1",
+     "slide_chars": 8
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 51,
+     "key": "s051_1",
+     "slide_chars": 8
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 52,
+     "key": "s052_1",
+     "slide_chars": 8
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 52,
+     "key": "s052_2",
+     "slide_chars": 8
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 53,
+     "key": "s053_1",
+     "slide_chars": 115
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 54,
+     "key": "s054_1",
+     "slide_chars": 79
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 54,
+     "key": "s054_2",
+     "slide_chars": 79
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 55,
+     "key": "s055_1",
+     "slide_chars": 12
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 56,
+     "key": "s056_1",
+     "slide_chars": 78
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 57,
+     "key": "s057_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 58,
+     "key": "s058_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 59,
+     "key": "s059_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 60,
+     "key": "s060_1",
+     "slide_chars": 70
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 60,
+     "key": "s060_2",
+     "slide_chars": 70
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 61,
+     "key": "s061_1",
+     "slide_chars": 61
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 62,
+     "key": "s062_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 63,
+     "key": "s063_1",
+     "slide_chars": 65
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 64,
+     "key": "s064_1",
+     "slide_chars": 95
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 65,
+     "key": "s065_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 66,
+     "key": "s066_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 67,
+     "key": "s067_1",
+     "slide_chars": 12
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 68,
+     "key": "s068_1",
+     "slide_chars": 12
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 69,
+     "key": "s069_1",
+     "slide_chars": 118
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 70,
+     "key": "s070_1",
+     "slide_chars": 9
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 71,
+     "key": "s071_1",
+     "slide_chars": 158
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 72,
+     "key": "s072_1",
+     "slide_chars": 100
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 74,
+     "key": "s074_1",
+     "slide_chars": 83
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 75,
+     "key": "s075_1",
+     "slide_chars": 54
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 76,
+     "key": "s076_1",
+     "slide_chars": 125
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 77,
+     "key": "s077_1",
+     "slide_chars": 118
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 78,
+     "key": "s078_1",
+     "slide_chars": 132
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 79,
+     "key": "s079_1",
+     "slide_chars": 114
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 80,
+     "key": "s080_1",
+     "slide_chars": 85
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 81,
+     "key": "s081_1",
+     "slide_chars": 78
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 82,
+     "key": "s082_1",
+     "slide_chars": 50
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 83,
+     "key": "s083_1",
+     "slide_chars": 72
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 84,
+     "key": "s084_1",
+     "slide_chars": 71
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 85,
+     "key": "s085_1",
+     "slide_chars": 62
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 86,
+     "key": "s086_1",
+     "slide_chars": 56
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 87,
+     "key": "s087_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 88,
+     "key": "s088_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 89,
+     "key": "s089_1",
+     "slide_chars": 4
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 90,
+     "key": "s090_1",
+     "slide_chars": 153
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 91,
+     "key": "s091_1",
+     "slide_chars": 122
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 92,
+     "key": "s092_1",
+     "slide_chars": 134
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 93,
+     "key": "s093_1",
+     "slide_chars": 102
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 94,
+     "key": "s094_1",
+     "slide_chars": 99
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 95,
+     "key": "s095_1",
+     "slide_chars": 96
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 96,
+     "key": "s096_1",
+     "slide_chars": 76
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 97,
+     "key": "s097_1",
+     "slide_chars": 155
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 98,
+     "key": "s098_1",
+     "slide_chars": 120
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 99,
+     "key": "s099_1",
+     "slide_chars": 112
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 100,
+     "key": "s100_1",
+     "slide_chars": 10
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 101,
+     "key": "s101_1",
+     "slide_chars": 116
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 101,
+     "key": "s101_2",
+     "slide_chars": 116
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 102,
+     "key": "s102_1",
+     "slide_chars": 95
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 103,
+     "key": "s103_1",
+     "slide_chars": 96
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 104,
+     "key": "s104_1",
+     "slide_chars": 125
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 105,
+     "key": "s105_1",
+     "slide_chars": 116
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 107,
+     "key": "s107_1",
+     "slide_chars": 120
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 108,
+     "key": "s108_1",
+     "slide_chars": 11
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 109,
+     "key": "s109_1",
+     "slide_chars": 14
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 109,
+     "key": "s109_2",
+     "slide_chars": 14
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 110,
+     "key": "s110_1",
+     "slide_chars": 99
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 111,
+     "key": "s111_1",
+     "slide_chars": 5
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 113,
+     "key": "s113_1",
+     "slide_chars": 5
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 115,
+     "key": "s115_1",
+     "slide_chars": 145
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 116,
+     "key": "s116_1",
+     "slide_chars": 27
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 117,
+     "key": "s117_1",
+     "slide_chars": 114
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 118,
+     "key": "s118_1",
+     "slide_chars": 5
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 119,
+     "key": "s119_1",
+     "slide_chars": 5
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 120,
+     "key": "s120_1",
+     "slide_chars": 49
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 122,
+     "key": "s122_1",
+     "slide_chars": 103
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 123,
+     "key": "s123_1",
+     "slide_chars": 69
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 124,
+     "key": "s124_1",
+     "slide_chars": 12
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 126,
+     "key": "s126_1",
+     "slide_chars": 109
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 127,
+     "key": "s127_1",
+     "slide_chars": 135
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 128,
+     "key": "s128_1",
+     "slide_chars": 137
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 129,
+     "key": "s129_1",
+     "slide_chars": 75
+    }
+   ]
+  },
+  {
+   "stem": "第二章 网络营销-1",
+   "pptx": "/home/vasant/projects/personal/course-docs/A07电子商务/第二章 网络营销-1.pptx",
+   "slides": 102,
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 1,
+     "key": "s001_1",
+     "slide_chars": 38
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 3,
+     "key": "s003_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 4,
+     "key": "s004_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 5,
+     "key": "s005_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 6,
+     "key": "s006_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 7,
+     "key": "s007_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 8,
+     "key": "s008_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 9,
+     "key": "s009_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 10,
+     "key": "s010_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 11,
+     "key": "s011_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 11,
+     "key": "s011_2",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 12,
+     "key": "s012_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 13,
+     "key": "s013_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 14,
+     "key": "s014_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 15,
+     "key": "s015_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 16,
+     "key": "s016_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 17,
+     "key": "s017_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 18,
+     "key": "s018_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 19,
+     "key": "s019_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 20,
+     "key": "s020_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 21,
+     "key": "s021_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 21,
+     "key": "s021_2",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 22,
+     "key": "s022_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 23,
+     "key": "s023_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 24,
+     "key": "s024_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 25,
+     "key": "s025_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 26,
+     "key": "s026_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 27,
+     "key": "s027_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 28,
+     "key": "s028_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 28,
+     "key": "s028_2",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 29,
+     "key": "s029_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 30,
+     "key": "s030_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 31,
+     "key": "s031_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 32,
+     "key": "s032_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 33,
+     "key": "s033_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 34,
+     "key": "s034_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 35,
+     "key": "s035_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 36,
+     "key": "s036_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 37,
+     "key": "s037_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 38,
+     "key": "s038_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 39,
+     "key": "s039_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 40,
+     "key": "s040_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 41,
+     "key": "s041_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 42,
+     "key": "s042_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 43,
+     "key": "s043_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 44,
+     "key": "s044_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 45,
+     "key": "s045_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 46,
+     "key": "s046_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 47,
+     "key": "s047_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 47,
+     "key": "s047_2",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 48,
+     "key": "s048_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 49,
+     "key": "s049_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 50,
+     "key": "s050_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 51,
+     "key": "s051_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 52,
+     "key": "s052_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 53,
+     "key": "s053_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 54,
+     "key": "s054_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 55,
+     "key": "s055_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 56,
+     "key": "s056_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 57,
+     "key": "s057_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 58,
+     "key": "s058_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 58,
+     "key": "s058_2",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 59,
+     "key": "s059_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 60,
+     "key": "s060_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 61,
+     "key": "s061_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 62,
+     "key": "s062_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 63,
+     "key": "s063_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 63,
+     "key": "s063_2",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 64,
+     "key": "s064_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 65,
+     "key": "s065_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 66,
+     "key": "s066_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 67,
+     "key": "s067_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 68,
+     "key": "s068_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 69,
+     "key": "s069_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 69,
+     "key": "s069_2",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 70,
+     "key": "s070_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 71,
+     "key": "s071_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 72,
+     "key": "s072_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 73,
+     "key": "s073_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 74,
+     "key": "s074_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 75,
+     "key": "s075_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 76,
+     "key": "s076_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 77,
+     "key": "s077_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 78,
+     "key": "s078_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 79,
+     "key": "s079_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 80,
+     "key": "s080_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 81,
+     "key": "s081_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 82,
+     "key": "s082_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 83,
+     "key": "s083_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 84,
+     "key": "s084_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 85,
+     "key": "s085_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 86,
+     "key": "s086_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 87,
+     "key": "s087_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 88,
+     "key": "s088_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 89,
+     "key": "s089_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 90,
+     "key": "s090_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 91,
+     "key": "s091_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 92,
+     "key": "s092_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 93,
+     "key": "s093_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 94,
+     "key": "s094_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 95,
+     "key": "s095_1",
+     "slide_chars": 0
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 96,
+     "key": "s096_1",
+     "slide_chars": 0
+    }
+   ]
+  }
+ ],
+ "images": [
+  {
+   "sha": "e452909cdf9a639e9116b12b94581f5812c6e4ea",
+   "w": 308,
+   "h": 117,
+   "bytes": 50106,
+   "file": "blobs/e452909cdf9a639e9116b12b94581f5812c6e4ea.png",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 1,
+     "key": "s001_1",
+     "slide_chars": 38
+    },
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 1,
+     "key": "s001_1",
+     "slide_chars": 38
+    }
+   ]
+  },
+  {
+   "sha": "2e066515572a95d3d5cc08c28c0445850dd122f3",
+   "w": 374,
+   "h": 274,
+   "bytes": 37267,
+   "file": "blobs/2e066515572a95d3d5cc08c28c0445850dd122f3.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 3,
+     "key": "s003_1",
+     "slide_chars": 53
+    }
+   ]
+  },
+  {
+   "sha": "6909b62e5d16324b1a4fed302c133ff7ec76b756",
+   "w": 380,
+   "h": 230,
+   "bytes": 32985,
+   "file": "blobs/6909b62e5d16324b1a4fed302c133ff7ec76b756.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 3,
+     "key": "s003_2",
+     "slide_chars": 53
+    }
+   ]
+  },
+  {
+   "sha": "112cf4a7b1836a0d7bf42e13c68cf07c34825322",
+   "w": 440,
+   "h": 316,
+   "bytes": 44405,
+   "file": "blobs/112cf4a7b1836a0d7bf42e13c68cf07c34825322.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 4,
+     "key": "s004_1",
+     "slide_chars": 65
+    }
+   ]
+  },
+  {
+   "sha": "0ab3df074801fe74a981d1abcafba05f453a2f70",
+   "w": 456,
+   "h": 298,
+   "bytes": 30211,
+   "file": "blobs/0ab3df074801fe74a981d1abcafba05f453a2f70.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 4,
+     "key": "s004_2",
+     "slide_chars": 65
+    }
+   ]
+  },
+  {
+   "sha": "ae65ad47fd828ba79fa5fdf6db5b946226d89b81",
+   "w": 372,
+   "h": 254,
+   "bytes": 30961,
+   "file": "blobs/ae65ad47fd828ba79fa5fdf6db5b946226d89b81.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 5,
+     "key": "s005_1",
+     "slide_chars": 191
+    }
+   ]
+  },
+  {
+   "sha": "4b292de5317148f99c5fc5ed8b7031217cb9d1aa",
+   "w": 362,
+   "h": 246,
+   "bytes": 40705,
+   "file": "blobs/4b292de5317148f99c5fc5ed8b7031217cb9d1aa.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 5,
+     "key": "s005_2",
+     "slide_chars": 191
+    }
+   ]
+  },
+  {
+   "sha": "88ce6d5577de51ebf0b5dbc0e758e0c186b66d99",
+   "w": 698,
+   "h": 482,
+   "bytes": 75434,
+   "file": "blobs/88ce6d5577de51ebf0b5dbc0e758e0c186b66d99.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 6,
+     "key": "s006_1",
+     "slide_chars": 57
+    }
+   ]
+  },
+  {
+   "sha": "2d9446a0c36e21b36d83bc3cfa040b7d77dcd983",
+   "w": 724,
+   "h": 470,
+   "bytes": 67984,
+   "file": "blobs/2d9446a0c36e21b36d83bc3cfa040b7d77dcd983.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 6,
+     "key": "s006_2",
+     "slide_chars": 57
+    }
+   ]
+  },
+  {
+   "sha": "e2cbf7c9d22aa0573e5274458dbb80477a4d9d31",
+   "w": 396,
+   "h": 230,
+   "bytes": 23433,
+   "file": "blobs/e2cbf7c9d22aa0573e5274458dbb80477a4d9d31.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 7,
+     "key": "s007_1",
+     "slide_chars": 10
+    }
+   ]
+  },
+  {
+   "sha": "faa81597f9892cfdf9080261960eb6b8f8fb9baf",
+   "w": 382,
+   "h": 276,
+   "bytes": 33141,
+   "file": "blobs/faa81597f9892cfdf9080261960eb6b8f8fb9baf.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 7,
+     "key": "s007_2",
+     "slide_chars": 10
+    }
+   ]
+  },
+  {
+   "sha": "e93bd6acf00871a19acfd909ea65720414ad72d0",
+   "w": 348,
+   "h": 250,
+   "bytes": 26760,
+   "file": "blobs/e93bd6acf00871a19acfd909ea65720414ad72d0.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 7,
+     "key": "s007_3",
+     "slide_chars": 10
+    }
+   ]
+  },
+  {
+   "sha": "eef12c170815a7af6553ee5b99daa5ba2755f6d0",
+   "w": 356,
+   "h": 250,
+   "bytes": 27349,
+   "file": "blobs/eef12c170815a7af6553ee5b99daa5ba2755f6d0.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 7,
+     "key": "s007_4",
+     "slide_chars": 10
+    }
+   ]
+  },
+  {
+   "sha": "44e300cffa4ffbf9a3f907d6f03026f0be7eae97",
+   "w": 492,
+   "h": 90,
+   "bytes": 5274,
+   "file": "blobs/44e300cffa4ffbf9a3f907d6f03026f0be7eae97.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 8,
+     "key": "s008_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "198d58f7834b482d44c008b1c27288b3db336083",
+   "w": 1550,
+   "h": 754,
+   "bytes": 205775,
+   "file": "blobs/198d58f7834b482d44c008b1c27288b3db336083.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 8,
+     "key": "s008_2",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "c238f0d8d09e1f15102d50a0ea86c5caefcf531f",
+   "w": 640,
+   "h": 552,
+   "bytes": 32372,
+   "file": "blobs/c238f0d8d09e1f15102d50a0ea86c5caefcf531f.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 9,
+     "key": "s009_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "14479a65f7576b4db0b15dcad64222a5d949ecf0",
+   "w": 640,
+   "h": 539,
+   "bytes": 35199,
+   "file": "blobs/14479a65f7576b4db0b15dcad64222a5d949ecf0.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 10,
+     "key": "s010_1",
+     "slide_chars": 14
+    }
+   ]
+  },
+  {
+   "sha": "f8b95787f11fadc7b178e0193f60b00e71430284",
+   "w": 437,
+   "h": 596,
+   "bytes": 7500990,
+   "file": "blobs/f8b95787f11fadc7b178e0193f60b00e71430284.gif",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 11,
+     "key": "s011_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "5bcc8edb4638d9ec2a8b6295cb81d6928f1f343d",
+   "w": 640,
+   "h": 353,
+   "bytes": 25347,
+   "file": "blobs/5bcc8edb4638d9ec2a8b6295cb81d6928f1f343d.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 12,
+     "key": "s012_1",
+     "slide_chars": 23
+    }
+   ]
+  },
+  {
+   "sha": "020117c762902f7ac53fc9c1432cfab38137fd00",
+   "w": 1079,
+   "h": 637,
+   "bytes": 3426333,
+   "file": "blobs/020117c762902f7ac53fc9c1432cfab38137fd00.gif",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 13,
+     "key": "s013_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "eff41b9fb434757a6fcc54f34863f3af97c865ee",
+   "w": 824,
+   "h": 200,
+   "bytes": 48794,
+   "file": "blobs/eff41b9fb434757a6fcc54f34863f3af97c865ee.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 14,
+     "key": "s014_1",
+     "slide_chars": 41
+    }
+   ]
+  },
+  {
+   "sha": "4506b354aa3e7226db60941d0b0daa177e0b1f2f",
+   "w": 416,
+   "h": 246,
+   "bytes": 37963,
+   "file": "blobs/4506b354aa3e7226db60941d0b0daa177e0b1f2f.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 15,
+     "key": "s015_1",
+     "slide_chars": 114
+    }
+   ]
+  },
+  {
+   "sha": "d8937c32e7fa08aad5c9be351ac90dd8cfb17364",
+   "w": 480,
+   "h": 272,
+   "bytes": 47796,
+   "file": "blobs/d8937c32e7fa08aad5c9be351ac90dd8cfb17364.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 15,
+     "key": "s015_2",
+     "slide_chars": 114
+    }
+   ]
+  },
+  {
+   "sha": "99607ac751056342efb8fab44943297349777cb7",
+   "w": 458,
+   "h": 224,
+   "bytes": 54574,
+   "file": "blobs/99607ac751056342efb8fab44943297349777cb7.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 16,
+     "key": "s016_1",
+     "slide_chars": 142
+    }
+   ]
+  },
+  {
+   "sha": "32724893fa1f95f880968771841a6e18b3b3a869",
+   "w": 310,
+   "h": 268,
+   "bytes": 21067,
+   "file": "blobs/32724893fa1f95f880968771841a6e18b3b3a869.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 19,
+     "key": "s019_1",
+     "slide_chars": 137
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 20,
+     "key": "s020_1",
+     "slide_chars": 175
+    }
+   ]
+  },
+  {
+   "sha": "9719908e98d34e67e1fbfc401785f2c2dc089f0f",
+   "w": 452,
+   "h": 272,
+   "bytes": 30505,
+   "file": "blobs/9719908e98d34e67e1fbfc401785f2c2dc089f0f.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 21,
+     "key": "s021_1",
+     "slide_chars": 80
+    }
+   ]
+  },
+  {
+   "sha": "2a133c268b7851245cba5490096ece12f707f29b",
+   "w": 738,
+   "h": 208,
+   "bytes": 32808,
+   "file": "blobs/2a133c268b7851245cba5490096ece12f707f29b.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 22,
+     "key": "s022_1",
+     "slide_chars": 112
+    }
+   ]
+  },
+  {
+   "sha": "b8ec2bd667b899eb2aaf81c217664eafdd9acd12",
+   "w": 514,
+   "h": 234,
+   "bytes": 56942,
+   "file": "blobs/b8ec2bd667b899eb2aaf81c217664eafdd9acd12.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 23,
+     "key": "s023_1",
+     "slide_chars": 66
+    }
+   ]
+  },
+  {
+   "sha": "5424b719d3362d856ee0c7eecba6e5682bab93c6",
+   "w": 414,
+   "h": 274,
+   "bytes": 20771,
+   "file": "blobs/5424b719d3362d856ee0c7eecba6e5682bab93c6.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 24,
+     "key": "s024_1",
+     "slide_chars": 162
+    }
+   ]
+  },
+  {
+   "sha": "d919d22f39465530855beac5a31c97ad01ef6778",
+   "w": 738,
+   "h": 224,
+   "bytes": 33281,
+   "file": "blobs/d919d22f39465530855beac5a31c97ad01ef6778.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 25,
+     "key": "s025_1",
+     "slide_chars": 136
+    }
+   ]
+  },
+  {
+   "sha": "53fc533d64b2f4eaf6ee97cdb9b66d74a8ae31d8",
+   "w": 666,
+   "h": 246,
+   "bytes": 36848,
+   "file": "blobs/53fc533d64b2f4eaf6ee97cdb9b66d74a8ae31d8.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 27,
+     "key": "s027_1",
+     "slide_chars": 165
+    }
+   ]
+  },
+  {
+   "sha": "65133dd5fa46f8d59e7866a420d80fa66c7652ec",
+   "w": 514,
+   "h": 286,
+   "bytes": 31434,
+   "file": "blobs/65133dd5fa46f8d59e7866a420d80fa66c7652ec.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 30,
+     "key": "s030_1",
+     "slide_chars": 138
+    }
+   ]
+  },
+  {
+   "sha": "4756407c7a19b34927a1c0460b87402971c169b9",
+   "w": 1128,
+   "h": 524,
+   "bytes": 78672,
+   "file": "blobs/4756407c7a19b34927a1c0460b87402971c169b9.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 31,
+     "key": "s031_1",
+     "slide_chars": 93
+    }
+   ]
+  },
+  {
+   "sha": "abbe4b6df6b13192986130a3a270b4a40b2be5f8",
+   "w": 605,
+   "h": 375,
+   "bytes": 21274,
+   "file": "blobs/abbe4b6df6b13192986130a3a270b4a40b2be5f8.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 32,
+     "key": "s032_1",
+     "slide_chars": 94
+    }
+   ]
+  },
+  {
+   "sha": "9a81494032a1c781931190354d7b1c7b29c86feb",
+   "w": 410,
+   "h": 206,
+   "bytes": 30874,
+   "file": "blobs/9a81494032a1c781931190354d7b1c7b29c86feb.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 32,
+     "key": "s032_2",
+     "slide_chars": 94
+    }
+   ]
+  },
+  {
+   "sha": "ce713f34efc6203ab58526c5de829db3517523f7",
+   "w": 610,
+   "h": 378,
+   "bytes": 24708,
+   "file": "blobs/ce713f34efc6203ab58526c5de829db3517523f7.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 34,
+     "key": "s034_1",
+     "slide_chars": 101
+    }
+   ]
+  },
+  {
+   "sha": "b73aabdfb69f0f7065836fcf22817009e7fb5c5c",
+   "w": 749,
+   "h": 500,
+   "bytes": 47530,
+   "file": "blobs/b73aabdfb69f0f7065836fcf22817009e7fb5c5c.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 34,
+     "key": "s034_2",
+     "slide_chars": 101
+    }
+   ]
+  },
+  {
+   "sha": "4020cfff519dd8266a71a6881b0973f6b1175b9f",
+   "w": 500,
+   "h": 322,
+   "bytes": 17937,
+   "file": "blobs/4020cfff519dd8266a71a6881b0973f6b1175b9f.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 34,
+     "key": "s034_3",
+     "slide_chars": 101
+    }
+   ]
+  },
+  {
+   "sha": "761dc08f29013cb0451e701ed6bebffa8ed2fe47",
+   "w": 376,
+   "h": 294,
+   "bytes": 51148,
+   "file": "blobs/761dc08f29013cb0451e701ed6bebffa8ed2fe47.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 35,
+     "key": "s035_1",
+     "slide_chars": 143
+    }
+   ]
+  },
+  {
+   "sha": "f4dc04f212240635ea826fbc2dc6eeabfb1a7356",
+   "w": 410,
+   "h": 390,
+   "bytes": 111258,
+   "file": "blobs/f4dc04f212240635ea826fbc2dc6eeabfb1a7356.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 36,
+     "key": "s036_1",
+     "slide_chars": 192
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 37,
+     "key": "s037_1",
+     "slide_chars": 3
+    }
+   ]
+  },
+  {
+   "sha": "be23a603a188d33f43bed54e663db4e57cfd164e",
+   "w": 378,
+   "h": 372,
+   "bytes": 39017,
+   "file": "blobs/be23a603a188d33f43bed54e663db4e57cfd164e.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 38,
+     "key": "s038_1",
+     "slide_chars": 107
+    }
+   ]
+  },
+  {
+   "sha": "a74b5611dbc58f733330f5d65493ed2195076d0a",
+   "w": 332,
+   "h": 280,
+   "bytes": 25916,
+   "file": "blobs/a74b5611dbc58f733330f5d65493ed2195076d0a.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 38,
+     "key": "s038_2",
+     "slide_chars": 107
+    }
+   ]
+  },
+  {
+   "sha": "204f7eddfc802ae6381504b03b38206d78866d96",
+   "w": 392,
+   "h": 192,
+   "bytes": 25687,
+   "file": "blobs/204f7eddfc802ae6381504b03b38206d78866d96.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 39,
+     "key": "s039_1",
+     "slide_chars": 87
+    }
+   ]
+  },
+  {
+   "sha": "295bb55933ca26755f34615ea535af414867d7ee",
+   "w": 402,
+   "h": 206,
+   "bytes": 21177,
+   "file": "blobs/295bb55933ca26755f34615ea535af414867d7ee.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 40,
+     "key": "s040_1",
+     "slide_chars": 84
+    }
+   ]
+  },
+  {
+   "sha": "fb3a79997c66470c509e83a04f3a0a381d1801d0",
+   "w": 514,
+   "h": 222,
+   "bytes": 21852,
+   "file": "blobs/fb3a79997c66470c509e83a04f3a0a381d1801d0.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 41,
+     "key": "s041_1",
+     "slide_chars": 6
+    }
+   ]
+  },
+  {
+   "sha": "fe1805414aa0318c22e5e18ab72df09ccdee28bc",
+   "w": 728,
+   "h": 264,
+   "bytes": 32595,
+   "file": "blobs/fe1805414aa0318c22e5e18ab72df09ccdee28bc.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 42,
+     "key": "s042_1",
+     "slide_chars": 6
+    }
+   ]
+  },
+  {
+   "sha": "29783c0ac039cc3598ff1a9e8205b41304f03bf2",
+   "w": 476,
+   "h": 284,
+   "bytes": 27535,
+   "file": "blobs/29783c0ac039cc3598ff1a9e8205b41304f03bf2.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 43,
+     "key": "s043_1",
+     "slide_chars": 6
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 44,
+     "key": "s044_1",
+     "slide_chars": 14
+    }
+   ]
+  },
+  {
+   "sha": "dd6e5700d01193548af9c925525368cffc2a2d6f",
+   "w": 436,
+   "h": 234,
+   "bytes": 24940,
+   "file": "blobs/dd6e5700d01193548af9c925525368cffc2a2d6f.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 43,
+     "key": "s043_2",
+     "slide_chars": 6
+    },
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 44,
+     "key": "s044_2",
+     "slide_chars": 14
+    }
+   ]
+  },
+  {
+   "sha": "3c709bf8171b1397ba0e32c7f6b51609f9d21543",
+   "w": 902,
+   "h": 492,
+   "bytes": 47647,
+   "file": "blobs/3c709bf8171b1397ba0e32c7f6b51609f9d21543.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 45,
+     "key": "s045_1",
+     "slide_chars": 13
+    }
+   ]
+  },
+  {
+   "sha": "ff20a3438ba7eaa44d59cd89167b1cbbecc7efee",
+   "w": 794,
+   "h": 234,
+   "bytes": 31712,
+   "file": "blobs/ff20a3438ba7eaa44d59cd89167b1cbbecc7efee.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 46,
+     "key": "s046_1",
+     "slide_chars": 6
+    }
+   ]
+  },
+  {
+   "sha": "3e029c6d9ea0d43e860e23d62b184fbb046c6b0b",
+   "w": 900,
+   "h": 385,
+   "bytes": 154206,
+   "file": "blobs/3e029c6d9ea0d43e860e23d62b184fbb046c6b0b.png",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 47,
+     "key": "s047_1",
+     "slide_chars": 34
+    }
+   ]
+  },
+  {
+   "sha": "07de1f82af1d510a60560e476980b53e0454f8ad",
+   "w": 482,
+   "h": 258,
+   "bytes": 27523,
+   "file": "blobs/07de1f82af1d510a60560e476980b53e0454f8ad.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 48,
+     "key": "s048_1",
+     "slide_chars": 8
+    }
+   ]
+  },
+  {
+   "sha": "4875e97d7da6f5f588ca4c9857406051253cbbc8",
+   "w": 554,
+   "h": 256,
+   "bytes": 29298,
+   "file": "blobs/4875e97d7da6f5f588ca4c9857406051253cbbc8.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 49,
+     "key": "s049_1",
+     "slide_chars": 8
+    }
+   ]
+  },
+  {
+   "sha": "e4d9342e7ec8fdf5dc79730eab454a5807f1e9de",
+   "w": 578,
+   "h": 216,
+   "bytes": 30225,
+   "file": "blobs/e4d9342e7ec8fdf5dc79730eab454a5807f1e9de.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 49,
+     "key": "s049_2",
+     "slide_chars": 8
+    }
+   ]
+  },
+  {
+   "sha": "f0e182c88bf45c1ffb6f010d8e7f698fb1103a46",
+   "w": 678,
+   "h": 390,
+   "bytes": 39276,
+   "file": "blobs/f0e182c88bf45c1ffb6f010d8e7f698fb1103a46.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 50,
+     "key": "s050_1",
+     "slide_chars": 8
+    }
+   ]
+  },
+  {
+   "sha": "2615d6fd0d88106b243b3793d23901c89cc1fc12",
+   "w": 472,
+   "h": 240,
+   "bytes": 27271,
+   "file": "blobs/2615d6fd0d88106b243b3793d23901c89cc1fc12.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 51,
+     "key": "s051_1",
+     "slide_chars": 8
+    }
+   ]
+  },
+  {
+   "sha": "4f652b935dd94b63d9384ba714cb882a48ec2f42",
+   "w": 332,
+   "h": 210,
+   "bytes": 19366,
+   "file": "blobs/4f652b935dd94b63d9384ba714cb882a48ec2f42.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 52,
+     "key": "s052_1",
+     "slide_chars": 8
+    }
+   ]
+  },
+  {
+   "sha": "553ace9d2e7dbf0b04ae2a0974d96793202764f1",
+   "w": 372,
+   "h": 210,
+   "bytes": 21680,
+   "file": "blobs/553ace9d2e7dbf0b04ae2a0974d96793202764f1.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 52,
+     "key": "s052_2",
+     "slide_chars": 8
+    }
+   ]
+  },
+  {
+   "sha": "aaec73672e589b3277cc0655df9c116557f06ad1",
+   "w": 354,
+   "h": 216,
+   "bytes": 18703,
+   "file": "blobs/aaec73672e589b3277cc0655df9c116557f06ad1.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 53,
+     "key": "s053_1",
+     "slide_chars": 115
+    }
+   ]
+  },
+  {
+   "sha": "a036bb0ef57ca6990c67684ed7041ab11b699b75",
+   "w": 434,
+   "h": 268,
+   "bytes": 24437,
+   "file": "blobs/a036bb0ef57ca6990c67684ed7041ab11b699b75.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 54,
+     "key": "s054_1",
+     "slide_chars": 79
+    }
+   ]
+  },
+  {
+   "sha": "fc2207c0c9b1dfbf41fdc70de6cb1cb6dd7fdcdb",
+   "w": 438,
+   "h": 236,
+   "bytes": 26733,
+   "file": "blobs/fc2207c0c9b1dfbf41fdc70de6cb1cb6dd7fdcdb.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 54,
+     "key": "s054_2",
+     "slide_chars": 79
+    }
+   ]
+  },
+  {
+   "sha": "76b191aeab0620440f24c6ce2c82384269cfed33",
+   "w": 774,
+   "h": 432,
+   "bytes": 64966,
+   "file": "blobs/76b191aeab0620440f24c6ce2c82384269cfed33.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 55,
+     "key": "s055_1",
+     "slide_chars": 12
+    }
+   ]
+  },
+  {
+   "sha": "68a5bdd133e4f5e9ad08593348aece970bd0173e",
+   "w": 548,
+   "h": 286,
+   "bytes": 40254,
+   "file": "blobs/68a5bdd133e4f5e9ad08593348aece970bd0173e.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 56,
+     "key": "s056_1",
+     "slide_chars": 78
+    }
+   ]
+  },
+  {
+   "sha": "fcb060e26660e44369737b54465a30668c7f7f7c",
+   "w": 734,
+   "h": 296,
+   "bytes": 47212,
+   "file": "blobs/fcb060e26660e44369737b54465a30668c7f7f7c.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 57,
+     "key": "s057_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "1ee2319e8ec1638f12b07bf591a4491585252646",
+   "w": 836,
+   "h": 276,
+   "bytes": 32026,
+   "file": "blobs/1ee2319e8ec1638f12b07bf591a4491585252646.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 58,
+     "key": "s058_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "240f79ec41b35fd9fef8433c3e96598e6f748c4c",
+   "w": 520,
+   "h": 358,
+   "bytes": 39668,
+   "file": "blobs/240f79ec41b35fd9fef8433c3e96598e6f748c4c.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 59,
+     "key": "s059_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "552a037206ae6f31d74ec7c03dbb41e067303fbf",
+   "w": 488,
+   "h": 266,
+   "bytes": 30464,
+   "file": "blobs/552a037206ae6f31d74ec7c03dbb41e067303fbf.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 60,
+     "key": "s060_1",
+     "slide_chars": 70
+    }
+   ]
+  },
+  {
+   "sha": "0bea131ede34b4868cb2a21bb6da2760a45b1769",
+   "w": 482,
+   "h": 272,
+   "bytes": 25045,
+   "file": "blobs/0bea131ede34b4868cb2a21bb6da2760a45b1769.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 60,
+     "key": "s060_2",
+     "slide_chars": 70
+    }
+   ]
+  },
+  {
+   "sha": "9e7c86b3d43986fe66f4fd04bee86d801759b0e1",
+   "w": 596,
+   "h": 230,
+   "bytes": 33633,
+   "file": "blobs/9e7c86b3d43986fe66f4fd04bee86d801759b0e1.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 61,
+     "key": "s061_1",
+     "slide_chars": 61
+    }
+   ]
+  },
+  {
+   "sha": "5e4109fa2c8941d7621db8b108b0f6d8efcd6d96",
+   "w": 722,
+   "h": 212,
+   "bytes": 33651,
+   "file": "blobs/5e4109fa2c8941d7621db8b108b0f6d8efcd6d96.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 62,
+     "key": "s062_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "6d069ac1d877fe3b355dc519cb3838b81174eebc",
+   "w": 648,
+   "h": 276,
+   "bytes": 30565,
+   "file": "blobs/6d069ac1d877fe3b355dc519cb3838b81174eebc.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 63,
+     "key": "s063_1",
+     "slide_chars": 65
+    }
+   ]
+  },
+  {
+   "sha": "c73b22adaa47023e50c3ed5745c6cf4b1055d5e7",
+   "w": 462,
+   "h": 312,
+   "bytes": 67464,
+   "file": "blobs/c73b22adaa47023e50c3ed5745c6cf4b1055d5e7.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 64,
+     "key": "s064_1",
+     "slide_chars": 95
+    }
+   ]
+  },
+  {
+   "sha": "354ffc263b28a1a13807855791e3b232d9b1d535",
+   "w": 1221,
+   "h": 469,
+   "bytes": 71405,
+   "file": "blobs/354ffc263b28a1a13807855791e3b232d9b1d535.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 65,
+     "key": "s065_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "67f0a0fe9b2329a1435e6befb52ec2135e9dca96",
+   "w": 628,
+   "h": 352,
+   "bytes": 46143,
+   "file": "blobs/67f0a0fe9b2329a1435e6befb52ec2135e9dca96.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 66,
+     "key": "s066_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "6b1ffe70ae797ce83dc2fbfb00b56892994121ad",
+   "w": 674,
+   "h": 358,
+   "bytes": 51420,
+   "file": "blobs/6b1ffe70ae797ce83dc2fbfb00b56892994121ad.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 67,
+     "key": "s067_1",
+     "slide_chars": 12
+    }
+   ]
+  },
+  {
+   "sha": "8bc7c5f44f9a258f6866346377793b3cb682dcf5",
+   "w": 1062,
+   "h": 936,
+   "bytes": 94731,
+   "file": "blobs/8bc7c5f44f9a258f6866346377793b3cb682dcf5.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 68,
+     "key": "s068_1",
+     "slide_chars": 12
+    }
+   ]
+  },
+  {
+   "sha": "3a8a45330ecdca637dc8bd59466755656f1621ff",
+   "w": 426,
+   "h": 276,
+   "bytes": 63691,
+   "file": "blobs/3a8a45330ecdca637dc8bd59466755656f1621ff.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 69,
+     "key": "s069_1",
+     "slide_chars": 118
+    }
+   ]
+  },
+  {
+   "sha": "f9992c241bdd80daf35195842bf75f2658e612c6",
+   "w": 746,
+   "h": 352,
+   "bytes": 47029,
+   "file": "blobs/f9992c241bdd80daf35195842bf75f2658e612c6.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 70,
+     "key": "s070_1",
+     "slide_chars": 9
+    }
+   ]
+  },
+  {
+   "sha": "b3dcdf0b14d4fa89caedda540d5521cdaf9a3d21",
+   "w": 318,
+   "h": 270,
+   "bytes": 18900,
+   "file": "blobs/b3dcdf0b14d4fa89caedda540d5521cdaf9a3d21.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 71,
+     "key": "s071_1",
+     "slide_chars": 158
+    }
+   ]
+  },
+  {
+   "sha": "9d35d4bd880123cb719d2330e4e8bd5fafda88b6",
+   "w": 408,
+   "h": 244,
+   "bytes": 13297,
+   "file": "blobs/9d35d4bd880123cb719d2330e4e8bd5fafda88b6.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 72,
+     "key": "s072_1",
+     "slide_chars": 100
+    }
+   ]
+  },
+  {
+   "sha": "54dbc04ee27ebb9d9e7c82d35ba7a97765ec5ccb",
+   "w": 332,
+   "h": 256,
+   "bytes": 23406,
+   "file": "blobs/54dbc04ee27ebb9d9e7c82d35ba7a97765ec5ccb.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 74,
+     "key": "s074_1",
+     "slide_chars": 83
+    }
+   ]
+  },
+  {
+   "sha": "c5a623f07c4e6a90ec125a771dd689ed816cbf39",
+   "w": 240,
+   "h": 386,
+   "bytes": 24791,
+   "file": "blobs/c5a623f07c4e6a90ec125a771dd689ed816cbf39.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 75,
+     "key": "s075_1",
+     "slide_chars": 54
+    }
+   ]
+  },
+  {
+   "sha": "b1b55c43281cacc624590789bdacd6e343b482e8",
+   "w": 438,
+   "h": 278,
+   "bytes": 55397,
+   "file": "blobs/b1b55c43281cacc624590789bdacd6e343b482e8.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 76,
+     "key": "s076_1",
+     "slide_chars": 125
+    }
+   ]
+  },
+  {
+   "sha": "2fd83a0de0044ad70b0fd9fdcf756aa3ad12dde4",
+   "w": 358,
+   "h": 200,
+   "bytes": 18570,
+   "file": "blobs/2fd83a0de0044ad70b0fd9fdcf756aa3ad12dde4.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 77,
+     "key": "s077_1",
+     "slide_chars": 118
+    }
+   ]
+  },
+  {
+   "sha": "4d5acc33000c7ec470fe218a702b4c4e37c0ef74",
+   "w": 436,
+   "h": 248,
+   "bytes": 43650,
+   "file": "blobs/4d5acc33000c7ec470fe218a702b4c4e37c0ef74.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 78,
+     "key": "s078_1",
+     "slide_chars": 132
+    }
+   ]
+  },
+  {
+   "sha": "4c31c8a3a34e0e6443e4703e8f116cbf4747015d",
+   "w": 424,
+   "h": 242,
+   "bytes": 23093,
+   "file": "blobs/4c31c8a3a34e0e6443e4703e8f116cbf4747015d.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 79,
+     "key": "s079_1",
+     "slide_chars": 114
+    }
+   ]
+  },
+  {
+   "sha": "92c9d3bdcad230d21fb6c450af45c3d123e93cca",
+   "w": 350,
+   "h": 250,
+   "bytes": 24504,
+   "file": "blobs/92c9d3bdcad230d21fb6c450af45c3d123e93cca.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 80,
+     "key": "s080_1",
+     "slide_chars": 85
+    }
+   ]
+  },
+  {
+   "sha": "209fbadff2f35a7a5b6915f9a564e72fc67c74dc",
+   "w": 478,
+   "h": 314,
+   "bytes": 40703,
+   "file": "blobs/209fbadff2f35a7a5b6915f9a564e72fc67c74dc.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 81,
+     "key": "s081_1",
+     "slide_chars": 78
+    }
+   ]
+  },
+  {
+   "sha": "c798bbbdbaedc3ad2e6caf00f0e83a10592a97f8",
+   "w": 454,
+   "h": 242,
+   "bytes": 28689,
+   "file": "blobs/c798bbbdbaedc3ad2e6caf00f0e83a10592a97f8.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 82,
+     "key": "s082_1",
+     "slide_chars": 50
+    }
+   ]
+  },
+  {
+   "sha": "ee4e6fa64c1e7345bea34bfec0722453d5d0bd98",
+   "w": 508,
+   "h": 296,
+   "bytes": 34515,
+   "file": "blobs/ee4e6fa64c1e7345bea34bfec0722453d5d0bd98.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 83,
+     "key": "s083_1",
+     "slide_chars": 72
+    }
+   ]
+  },
+  {
+   "sha": "e63a9b3b39c43f04414987b694104569084ec650",
+   "w": 376,
+   "h": 296,
+   "bytes": 36513,
+   "file": "blobs/e63a9b3b39c43f04414987b694104569084ec650.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 84,
+     "key": "s084_1",
+     "slide_chars": 71
+    }
+   ]
+  },
+  {
+   "sha": "597f96e88089469ac9548634dedaee4dfc99bdc9",
+   "w": 474,
+   "h": 268,
+   "bytes": 34783,
+   "file": "blobs/597f96e88089469ac9548634dedaee4dfc99bdc9.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 85,
+     "key": "s085_1",
+     "slide_chars": 62
+    }
+   ]
+  },
+  {
+   "sha": "a8e5a5e72ee5ef63b95615f8e8536127529949da",
+   "w": 416,
+   "h": 246,
+   "bytes": 23134,
+   "file": "blobs/a8e5a5e72ee5ef63b95615f8e8536127529949da.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 86,
+     "key": "s086_1",
+     "slide_chars": 56
+    }
+   ]
+  },
+  {
+   "sha": "b771891a3f231360fbd6eda22ce185410c624189",
+   "w": 1010,
+   "h": 458,
+   "bytes": 108711,
+   "file": "blobs/b771891a3f231360fbd6eda22ce185410c624189.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 87,
+     "key": "s087_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "a0f6e39672b443d817bb4e2f17903b6c1b23d947",
+   "w": 1016,
+   "h": 438,
+   "bytes": 103117,
+   "file": "blobs/a0f6e39672b443d817bb4e2f17903b6c1b23d947.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 88,
+     "key": "s088_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "4a50ded7293b120016175416430fea900dead44b",
+   "w": 1018,
+   "h": 444,
+   "bytes": 107443,
+   "file": "blobs/4a50ded7293b120016175416430fea900dead44b.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 89,
+     "key": "s089_1",
+     "slide_chars": 4
+    }
+   ]
+  },
+  {
+   "sha": "2e483c5d3723be4a72d3eff9725d06830cc84d5c",
+   "w": 410,
+   "h": 410,
+   "bytes": 30895,
+   "file": "blobs/2e483c5d3723be4a72d3eff9725d06830cc84d5c.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 90,
+     "key": "s090_1",
+     "slide_chars": 153
+    }
+   ]
+  },
+  {
+   "sha": "6f1514255d9d778c6d5e520283e273dc8a419aca",
+   "w": 706,
+   "h": 590,
+   "bytes": 69294,
+   "file": "blobs/6f1514255d9d778c6d5e520283e273dc8a419aca.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 91,
+     "key": "s091_1",
+     "slide_chars": 122
+    }
+   ]
+  },
+  {
+   "sha": "1cb78fd3ed008b77a82119533a0753763b5d5fd0",
+   "w": 712,
+   "h": 622,
+   "bytes": 74518,
+   "file": "blobs/1cb78fd3ed008b77a82119533a0753763b5d5fd0.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 92,
+     "key": "s092_1",
+     "slide_chars": 134
+    }
+   ]
+  },
+  {
+   "sha": "3592225c1b0dd38d8add614e876c0585866ade90",
+   "w": 460,
+   "h": 344,
+   "bytes": 30131,
+   "file": "blobs/3592225c1b0dd38d8add614e876c0585866ade90.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 93,
+     "key": "s093_1",
+     "slide_chars": 102
+    }
+   ]
+  },
+  {
+   "sha": "4130f25bdd32e0074d766b0da5ed8833baff5de9",
+   "w": 420,
+   "h": 220,
+   "bytes": 38084,
+   "file": "blobs/4130f25bdd32e0074d766b0da5ed8833baff5de9.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 94,
+     "key": "s094_1",
+     "slide_chars": 99
+    }
+   ]
+  },
+  {
+   "sha": "a296be0f890422dc24fd40977fc52fa2c6807783",
+   "w": 370,
+   "h": 294,
+   "bytes": 38979,
+   "file": "blobs/a296be0f890422dc24fd40977fc52fa2c6807783.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 95,
+     "key": "s095_1",
+     "slide_chars": 96
+    }
+   ]
+  },
+  {
+   "sha": "faf6390df10ed47956f67ab61a5d8446aa697e65",
+   "w": 278,
+   "h": 136,
+   "bytes": 17825,
+   "file": "blobs/faf6390df10ed47956f67ab61a5d8446aa697e65.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 96,
+     "key": "s096_1",
+     "slide_chars": 76
+    }
+   ]
+  },
+  {
+   "sha": "949d481f7cd73975f2d9dcded3b789fce69eeea4",
+   "w": 406,
+   "h": 284,
+   "bytes": 44886,
+   "file": "blobs/949d481f7cd73975f2d9dcded3b789fce69eeea4.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 97,
+     "key": "s097_1",
+     "slide_chars": 155
+    }
+   ]
+  },
+  {
+   "sha": "37e9e54a1806dfbd27cf58429c183eba5bb6939a",
+   "w": 224,
+   "h": 254,
+   "bytes": 20999,
+   "file": "blobs/37e9e54a1806dfbd27cf58429c183eba5bb6939a.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 98,
+     "key": "s098_1",
+     "slide_chars": 120
+    }
+   ]
+  },
+  {
+   "sha": "efad9b8cd1f2500b9cf28e91001536b538a94ae2",
+   "w": 366,
+   "h": 344,
+   "bytes": 30790,
+   "file": "blobs/efad9b8cd1f2500b9cf28e91001536b538a94ae2.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 99,
+     "key": "s099_1",
+     "slide_chars": 112
+    }
+   ]
+  },
+  {
+   "sha": "d37ae4d24b3f79a39f3082f3c5df5e599c458a85",
+   "w": 2336,
+   "h": 1312,
+   "bytes": 276077,
+   "file": "blobs/d37ae4d24b3f79a39f3082f3c5df5e599c458a85.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 100,
+     "key": "s100_1",
+     "slide_chars": 10
+    }
+   ]
+  },
+  {
+   "sha": "51e084f2bfa6266d7f38feee90f439836848bb8e",
+   "w": 585,
+   "h": 344,
+   "bytes": 76135,
+   "file": "blobs/51e084f2bfa6266d7f38feee90f439836848bb8e.png",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 101,
+     "key": "s101_1",
+     "slide_chars": 116
+    }
+   ]
+  },
+  {
+   "sha": "92852ff5b280aeab842e1f65bfa6339d0de5a771",
+   "w": 1148,
+   "h": 766,
+   "bytes": 34877,
+   "file": "blobs/92852ff5b280aeab842e1f65bfa6339d0de5a771.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 101,
+     "key": "s101_2",
+     "slide_chars": 116
+    }
+   ]
+  },
+  {
+   "sha": "d185145e04aad7184f22ddaa2596cb7dd66d9ce7",
+   "w": 400,
+   "h": 400,
+   "bytes": 29501,
+   "file": "blobs/d185145e04aad7184f22ddaa2596cb7dd66d9ce7.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 102,
+     "key": "s102_1",
+     "slide_chars": 95
+    }
+   ]
+  },
+  {
+   "sha": "4838a9742a568eb66a5cc3ff3e54e08dfa6127ef",
+   "w": 302,
+   "h": 234,
+   "bytes": 24478,
+   "file": "blobs/4838a9742a568eb66a5cc3ff3e54e08dfa6127ef.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 103,
+     "key": "s103_1",
+     "slide_chars": 96
+    }
+   ]
+  },
+  {
+   "sha": "b5992023a8878289457c90ad850613db7df730ec",
+   "w": 358,
+   "h": 230,
+   "bytes": 32484,
+   "file": "blobs/b5992023a8878289457c90ad850613db7df730ec.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 104,
+     "key": "s104_1",
+     "slide_chars": 125
+    }
+   ]
+  },
+  {
+   "sha": "4c19d8a5bf56e49a2e929acb914b7cdc08bf093e",
+   "w": 366,
+   "h": 252,
+   "bytes": 23737,
+   "file": "blobs/4c19d8a5bf56e49a2e929acb914b7cdc08bf093e.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 105,
+     "key": "s105_1",
+     "slide_chars": 116
+    }
+   ]
+  },
+  {
+   "sha": "37437f003c57f3b42602c88cd92cba03fe1fc34e",
+   "w": 478,
+   "h": 248,
+   "bytes": 30474,
+   "file": "blobs/37437f003c57f3b42602c88cd92cba03fe1fc34e.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 107,
+     "key": "s107_1",
+     "slide_chars": 120
+    }
+   ]
+  },
+  {
+   "sha": "895339999d49898974d7a548bf9d19d139b8d54c",
+   "w": 572,
+   "h": 452,
+   "bytes": 86757,
+   "file": "blobs/895339999d49898974d7a548bf9d19d139b8d54c.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 108,
+     "key": "s108_1",
+     "slide_chars": 11
+    }
+   ]
+  },
+  {
+   "sha": "539d4f345a6174c642537be6734aafb36e137994",
+   "w": 358,
+   "h": 210,
+   "bytes": 23517,
+   "file": "blobs/539d4f345a6174c642537be6734aafb36e137994.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 109,
+     "key": "s109_1",
+     "slide_chars": 14
+    }
+   ]
+  },
+  {
+   "sha": "298ef71f6280ff06ef0622710837055b55b819dd",
+   "w": 302,
+   "h": 208,
+   "bytes": 31457,
+   "file": "blobs/298ef71f6280ff06ef0622710837055b55b819dd.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 109,
+     "key": "s109_2",
+     "slide_chars": 14
+    }
+   ]
+  },
+  {
+   "sha": "7b2f62cd7654af623880e075135ea57b926e46f6",
+   "w": 382,
+   "h": 186,
+   "bytes": 28114,
+   "file": "blobs/7b2f62cd7654af623880e075135ea57b926e46f6.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 110,
+     "key": "s110_1",
+     "slide_chars": 99
+    }
+   ]
+  },
+  {
+   "sha": "101898dd264f9ef285c9e07af03c4966bf43d630",
+   "w": 556,
+   "h": 230,
+   "bytes": 36430,
+   "file": "blobs/101898dd264f9ef285c9e07af03c4966bf43d630.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 111,
+     "key": "s111_1",
+     "slide_chars": 5
+    }
+   ]
+  },
+  {
+   "sha": "06a0fb8079553e0e8b93e7d0ded22f350efe459e",
+   "w": 548,
+   "h": 356,
+   "bytes": 50707,
+   "file": "blobs/06a0fb8079553e0e8b93e7d0ded22f350efe459e.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 113,
+     "key": "s113_1",
+     "slide_chars": 5
+    }
+   ]
+  },
+  {
+   "sha": "a05e9f9b49b2baed9e2f88a32e3848bf6b042fdd",
+   "w": 438,
+   "h": 270,
+   "bytes": 32127,
+   "file": "blobs/a05e9f9b49b2baed9e2f88a32e3848bf6b042fdd.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 115,
+     "key": "s115_1",
+     "slide_chars": 145
+    }
+   ]
+  },
+  {
+   "sha": "5add720f07d149c278643b7a3eeeb20dc82b3026",
+   "w": 432,
+   "h": 374,
+   "bytes": 34219,
+   "file": "blobs/5add720f07d149c278643b7a3eeeb20dc82b3026.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 116,
+     "key": "s116_1",
+     "slide_chars": 27
+    }
+   ]
+  },
+  {
+   "sha": "efd990d50f321459cd27aaa5e0efe1120f61ae89",
+   "w": 460,
+   "h": 224,
+   "bytes": 34889,
+   "file": "blobs/efd990d50f321459cd27aaa5e0efe1120f61ae89.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 117,
+     "key": "s117_1",
+     "slide_chars": 114
+    }
+   ]
+  },
+  {
+   "sha": "28d2ca878adfea2ccc59ce280e01a007e19e66fd",
+   "w": 454,
+   "h": 260,
+   "bytes": 26930,
+   "file": "blobs/28d2ca878adfea2ccc59ce280e01a007e19e66fd.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 118,
+     "key": "s118_1",
+     "slide_chars": 5
+    }
+   ]
+  },
+  {
+   "sha": "bdfa22baed1f06e135ba861da2f6650082192bc7",
+   "w": 464,
+   "h": 298,
+   "bytes": 33193,
+   "file": "blobs/bdfa22baed1f06e135ba861da2f6650082192bc7.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 119,
+     "key": "s119_1",
+     "slide_chars": 5
+    }
+   ]
+  },
+  {
+   "sha": "2d85d41a71ee8cf6059fb6258670568eb07e7c36",
+   "w": 352,
+   "h": 268,
+   "bytes": 28014,
+   "file": "blobs/2d85d41a71ee8cf6059fb6258670568eb07e7c36.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 120,
+     "key": "s120_1",
+     "slide_chars": 49
+    }
+   ]
+  },
+  {
+   "sha": "eb974a8ab93dd3921109892d12d98d9231ecff80",
+   "w": 762,
+   "h": 438,
+   "bytes": 51587,
+   "file": "blobs/eb974a8ab93dd3921109892d12d98d9231ecff80.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 122,
+     "key": "s122_1",
+     "slide_chars": 103
+    }
+   ]
+  },
+  {
+   "sha": "b5e8c69158ac258ffdb57b0a18c2aeaddcccd02b",
+   "w": 582,
+   "h": 256,
+   "bytes": 50381,
+   "file": "blobs/b5e8c69158ac258ffdb57b0a18c2aeaddcccd02b.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 123,
+     "key": "s123_1",
+     "slide_chars": 69
+    }
+   ]
+  },
+  {
+   "sha": "08dac73d391012fc074db6f1cf8d7b95382288f7",
+   "w": 394,
+   "h": 264,
+   "bytes": 27194,
+   "file": "blobs/08dac73d391012fc074db6f1cf8d7b95382288f7.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 124,
+     "key": "s124_1",
+     "slide_chars": 12
+    }
+   ]
+  },
+  {
+   "sha": "49708533985b81cc5156c57b5d827bbdb76a9e19",
+   "w": 396,
+   "h": 286,
+   "bytes": 31748,
+   "file": "blobs/49708533985b81cc5156c57b5d827bbdb76a9e19.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 126,
+     "key": "s126_1",
+     "slide_chars": 109
+    }
+   ]
+  },
+  {
+   "sha": "186bbf6fc381a37c2fca7db818d43b2d121c47eb",
+   "w": 370,
+   "h": 276,
+   "bytes": 28824,
+   "file": "blobs/186bbf6fc381a37c2fca7db818d43b2d121c47eb.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 127,
+     "key": "s127_1",
+     "slide_chars": 135
+    }
+   ]
+  },
+  {
+   "sha": "0483c2d79fe3cd9833dfba867c2a7e39a08678f5",
+   "w": 382,
+   "h": 246,
+   "bytes": 27480,
+   "file": "blobs/0483c2d79fe3cd9833dfba867c2a7e39a08678f5.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 128,
+     "key": "s128_1",
+     "slide_chars": 137
+    }
+   ]
+  },
+  {
+   "sha": "25b9e87768a8b1a50450281bb4d0b50b62a83979",
+   "w": 414,
+   "h": 264,
+   "bytes": 29370,
+   "file": "blobs/25b9e87768a8b1a50450281bb4d0b50b62a83979.jpg",
+   "occurrences": [
+    {
+     "stem": "第一章 电子商务安全",
+     "slide": 129,
+     "key": "s129_1",
+     "slide_chars": 75
+    }
+   ]
+  },
+  {
+   "sha": "013060597dc91fd0915c66c371f1bda60d768381",
+   "w": 1434,
+   "h": 326,
+   "bytes": 94609,
+   "file": "blobs/013060597dc91fd0915c66c371f1bda60d768381.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 3,
+     "key": "s003_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "a2222d4cd010878df6abb824456059241711acf9",
+   "w": 1434,
+   "h": 962,
+   "bytes": 658194,
+   "file": "blobs/a2222d4cd010878df6abb824456059241711acf9.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 4,
+     "key": "s004_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "d95975cfddbb72738b7d880e92420148df1f6355",
+   "w": 1662,
+   "h": 986,
+   "bytes": 361443,
+   "file": "blobs/d95975cfddbb72738b7d880e92420148df1f6355.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 5,
+     "key": "s005_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "0b08ed5bc236077ed5ee9ee6d6cf9eed604f604a",
+   "w": 1934,
+   "h": 758,
+   "bytes": 599780,
+   "file": "blobs/0b08ed5bc236077ed5ee9ee6d6cf9eed604f604a.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 6,
+     "key": "s006_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "92376b718d0553b7d02e4a5a4c8213ae3eca4a98",
+   "w": 1446,
+   "h": 964,
+   "bytes": 279493,
+   "file": "blobs/92376b718d0553b7d02e4a5a4c8213ae3eca4a98.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 7,
+     "key": "s007_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "dc30525f5aae8c776c4d31bd334836769ac2b00b",
+   "w": 1554,
+   "h": 508,
+   "bytes": 159750,
+   "file": "blobs/dc30525f5aae8c776c4d31bd334836769ac2b00b.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 8,
+     "key": "s008_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "315fe8adc40bfd27292d8096130ac88f3b8353cb",
+   "w": 1354,
+   "h": 914,
+   "bytes": 235601,
+   "file": "blobs/315fe8adc40bfd27292d8096130ac88f3b8353cb.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 9,
+     "key": "s009_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "48be933d68ced0de48c3f40bd326f2f532eda403",
+   "w": 1824,
+   "h": 776,
+   "bytes": 246626,
+   "file": "blobs/48be933d68ced0de48c3f40bd326f2f532eda403.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 10,
+     "key": "s010_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "f00c7e6cba043211d3f740e029e229e0d9dca5a7",
+   "w": 620,
+   "h": 404,
+   "bytes": 39293,
+   "file": "blobs/f00c7e6cba043211d3f740e029e229e0d9dca5a7.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 11,
+     "key": "s011_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "d45d72ab79443871032659144881d88beb4dfeb0",
+   "w": 1868,
+   "h": 700,
+   "bytes": 165874,
+   "file": "blobs/d45d72ab79443871032659144881d88beb4dfeb0.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 11,
+     "key": "s011_2",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "a403bb6b0b2d364824e651f63a583bac07e1ca01",
+   "w": 1684,
+   "h": 960,
+   "bytes": 265982,
+   "file": "blobs/a403bb6b0b2d364824e651f63a583bac07e1ca01.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 12,
+     "key": "s012_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "a55df9c4334d29c27e1374f9780ec9043d02e4b8",
+   "w": 1934,
+   "h": 768,
+   "bytes": 277863,
+   "file": "blobs/a55df9c4334d29c27e1374f9780ec9043d02e4b8.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 13,
+     "key": "s013_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "d3de85f9dcc42f2a71e6e3389ee91b4f7339c585",
+   "w": 1464,
+   "h": 736,
+   "bytes": 248355,
+   "file": "blobs/d3de85f9dcc42f2a71e6e3389ee91b4f7339c585.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 14,
+     "key": "s014_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "e0997c91848089a99f51e4dc56bb2b088da6bb7c",
+   "w": 1786,
+   "h": 746,
+   "bytes": 225096,
+   "file": "blobs/e0997c91848089a99f51e4dc56bb2b088da6bb7c.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 15,
+     "key": "s015_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "1dc54925fbd5bd77bcd779131af5a54241c7b4f5",
+   "w": 1766,
+   "h": 878,
+   "bytes": 216283,
+   "file": "blobs/1dc54925fbd5bd77bcd779131af5a54241c7b4f5.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 16,
+     "key": "s016_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "c042f52a6aa917d0d6562de767b2c8022b8ff702",
+   "w": 1848,
+   "h": 906,
+   "bytes": 268482,
+   "file": "blobs/c042f52a6aa917d0d6562de767b2c8022b8ff702.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 17,
+     "key": "s017_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "4ad36fdc870dde2d96658abcfce00c8eebac350a",
+   "w": 960,
+   "h": 374,
+   "bytes": 406797,
+   "file": "blobs/4ad36fdc870dde2d96658abcfce00c8eebac350a.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 18,
+     "key": "s018_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "5bc6b87f4ad34ea3eb1eb6bb5f338a56a63fd2e6",
+   "w": 1836,
+   "h": 752,
+   "bytes": 248306,
+   "file": "blobs/5bc6b87f4ad34ea3eb1eb6bb5f338a56a63fd2e6.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 19,
+     "key": "s019_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "fc9a61a6f2a3dedb0de092f37dac80f4733518c1",
+   "w": 1934,
+   "h": 966,
+   "bytes": 562395,
+   "file": "blobs/fc9a61a6f2a3dedb0de092f37dac80f4733518c1.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 20,
+     "key": "s020_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "9e101fcf1c9097f96839856da6eb858f38319e85",
+   "w": 838,
+   "h": 522,
+   "bytes": 37482,
+   "file": "blobs/9e101fcf1c9097f96839856da6eb858f38319e85.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 21,
+     "key": "s021_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "7078cf0018f6e7001b70eb1fc24495ef86c6c6b4",
+   "w": 1766,
+   "h": 668,
+   "bytes": 128594,
+   "file": "blobs/7078cf0018f6e7001b70eb1fc24495ef86c6c6b4.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 21,
+     "key": "s021_2",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "b3eebbd4d3203dcab2c2bb475802d5fdb0db9c2d",
+   "w": 1650,
+   "h": 920,
+   "bytes": 162899,
+   "file": "blobs/b3eebbd4d3203dcab2c2bb475802d5fdb0db9c2d.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 22,
+     "key": "s022_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "2fef0fb43e40a48c6bfcd3ac3675f82446be07e1",
+   "w": 1418,
+   "h": 858,
+   "bytes": 166431,
+   "file": "blobs/2fef0fb43e40a48c6bfcd3ac3675f82446be07e1.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 23,
+     "key": "s023_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "e09aa60cd7831c20204667cc461472f76489ccfd",
+   "w": 1396,
+   "h": 726,
+   "bytes": 152271,
+   "file": "blobs/e09aa60cd7831c20204667cc461472f76489ccfd.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 24,
+     "key": "s024_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "d7cc11455fc77c9880424cbc81f1729e5727887e",
+   "w": 1934,
+   "h": 746,
+   "bytes": 262068,
+   "file": "blobs/d7cc11455fc77c9880424cbc81f1729e5727887e.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 25,
+     "key": "s025_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "e37e5095b714583dc2e1d3f2f736d0e130276484",
+   "w": 1850,
+   "h": 746,
+   "bytes": 269862,
+   "file": "blobs/e37e5095b714583dc2e1d3f2f736d0e130276484.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 26,
+     "key": "s026_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "b9f3758924a17d42f6d872f509898bf4ab8bffc0",
+   "w": 1684,
+   "h": 740,
+   "bytes": 171438,
+   "file": "blobs/b9f3758924a17d42f6d872f509898bf4ab8bffc0.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 27,
+     "key": "s027_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "20bec8ad7e3fe34ae48f7558599e08ddffe67334",
+   "w": 1852,
+   "h": 286,
+   "bytes": 93867,
+   "file": "blobs/20bec8ad7e3fe34ae48f7558599e08ddffe67334.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 28,
+     "key": "s028_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "2586128e97c88c1a0860d86e4c2da8f58ae8a370",
+   "w": 1934,
+   "h": 854,
+   "bytes": 805027,
+   "file": "blobs/2586128e97c88c1a0860d86e4c2da8f58ae8a370.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 28,
+     "key": "s028_2",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "001028f03a010b3fc013467fe40c990a2d0ffa15",
+   "w": 1904,
+   "h": 976,
+   "bytes": 582671,
+   "file": "blobs/001028f03a010b3fc013467fe40c990a2d0ffa15.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 29,
+     "key": "s029_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "fcaa4e8a1bc9da08b80560e5bba7f75bdf259d3d",
+   "w": 1946,
+   "h": 654,
+   "bytes": 478982,
+   "file": "blobs/fcaa4e8a1bc9da08b80560e5bba7f75bdf259d3d.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 30,
+     "key": "s030_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "62164711d1308b463a411482e83ad1be37e714ea",
+   "w": 1796,
+   "h": 1046,
+   "bytes": 427276,
+   "file": "blobs/62164711d1308b463a411482e83ad1be37e714ea.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 31,
+     "key": "s031_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "c6c5c4ba16b1cafaf5a198e3ad00bd99a8bf36ff",
+   "w": 1796,
+   "h": 788,
+   "bytes": 417441,
+   "file": "blobs/c6c5c4ba16b1cafaf5a198e3ad00bd99a8bf36ff.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 32,
+     "key": "s032_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "110bca436e045e1f77dcd997d11e4ac47d6352a2",
+   "w": 1934,
+   "h": 726,
+   "bytes": 687749,
+   "file": "blobs/110bca436e045e1f77dcd997d11e4ac47d6352a2.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 33,
+     "key": "s033_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "b06e3fe6a5871adaa57b87dbef13c68990795887",
+   "w": 1684,
+   "h": 864,
+   "bytes": 298455,
+   "file": "blobs/b06e3fe6a5871adaa57b87dbef13c68990795887.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 34,
+     "key": "s034_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "2e201751dec3cf97f3343f9ab4608f6308eba4e3",
+   "w": 1860,
+   "h": 918,
+   "bytes": 1533582,
+   "file": "blobs/2e201751dec3cf97f3343f9ab4608f6308eba4e3.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 35,
+     "key": "s035_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "d211571ca248f7ee9592e422293fe3828be77ce2",
+   "w": 1904,
+   "h": 786,
+   "bytes": 134580,
+   "file": "blobs/d211571ca248f7ee9592e422293fe3828be77ce2.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 36,
+     "key": "s036_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "16802028d620df05971c4cc6779b6ee7143a2533",
+   "w": 1934,
+   "h": 1114,
+   "bytes": 626358,
+   "file": "blobs/16802028d620df05971c4cc6779b6ee7143a2533.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 37,
+     "key": "s037_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "c47f70568c7a8ab335490806a735fcc6ac3d5897",
+   "w": 1434,
+   "h": 992,
+   "bytes": 508818,
+   "file": "blobs/c47f70568c7a8ab335490806a735fcc6ac3d5897.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 38,
+     "key": "s038_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "491db2978e0743327c88efc5a8da3bb823f0acbc",
+   "w": 1800,
+   "h": 942,
+   "bytes": 1202850,
+   "file": "blobs/491db2978e0743327c88efc5a8da3bb823f0acbc.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 39,
+     "key": "s039_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "e2be35873cd481af26158b3472dbd762dae7fe59",
+   "w": 1484,
+   "h": 956,
+   "bytes": 181122,
+   "file": "blobs/e2be35873cd481af26158b3472dbd762dae7fe59.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 40,
+     "key": "s040_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "48b681d610187b624b0cec0daa0a529c29f3c89b",
+   "w": 1800,
+   "h": 966,
+   "bytes": 321459,
+   "file": "blobs/48b681d610187b624b0cec0daa0a529c29f3c89b.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 41,
+     "key": "s041_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "b1020ae4898c4ce812f8dde3f165f53db486488f",
+   "w": 1684,
+   "h": 1052,
+   "bytes": 224146,
+   "file": "blobs/b1020ae4898c4ce812f8dde3f165f53db486488f.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 42,
+     "key": "s042_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "c2a7ee988a25a5196ae05461e30dd8110fa4f5cb",
+   "w": 1694,
+   "h": 878,
+   "bytes": 272734,
+   "file": "blobs/c2a7ee988a25a5196ae05461e30dd8110fa4f5cb.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 43,
+     "key": "s043_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "7bd3074a0452cb48824ecce3e3d02a5fdf59e9fe",
+   "w": 1944,
+   "h": 1114,
+   "bytes": 1414870,
+   "file": "blobs/7bd3074a0452cb48824ecce3e3d02a5fdf59e9fe.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 44,
+     "key": "s044_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "a39dcc44444cc09dc59dfc3ef6b57502ba563a0c",
+   "w": 1938,
+   "h": 1114,
+   "bytes": 733924,
+   "file": "blobs/a39dcc44444cc09dc59dfc3ef6b57502ba563a0c.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 45,
+     "key": "s045_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "aa35ba2e16380d11216b4b1f656ec43ecfb982b7",
+   "w": 1944,
+   "h": 942,
+   "bytes": 1086957,
+   "file": "blobs/aa35ba2e16380d11216b4b1f656ec43ecfb982b7.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 46,
+     "key": "s046_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "0c08bfabd80674f0e50bdbacc93cd3ef5f91a73a",
+   "w": 463,
+   "h": 455,
+   "bytes": 219061,
+   "file": "blobs/0c08bfabd80674f0e50bdbacc93cd3ef5f91a73a.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 47,
+     "key": "s047_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "015a6ee6a9acdb2429675d64a973c4380d9760fd",
+   "w": 1684,
+   "h": 878,
+   "bytes": 179435,
+   "file": "blobs/015a6ee6a9acdb2429675d64a973c4380d9760fd.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 47,
+     "key": "s047_2",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "da0b97b08d95c36c51de445a0abbe1a87b94fff6",
+   "w": 1684,
+   "h": 1054,
+   "bytes": 188458,
+   "file": "blobs/da0b97b08d95c36c51de445a0abbe1a87b94fff6.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 48,
+     "key": "s048_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "1da35322cc0795ed245e45291163587b20e040ac",
+   "w": 1684,
+   "h": 746,
+   "bytes": 131738,
+   "file": "blobs/1da35322cc0795ed245e45291163587b20e040ac.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 49,
+     "key": "s049_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "9aa2f624bb219aac890098dc3b6f03cd5caacc0f",
+   "w": 1934,
+   "h": 878,
+   "bytes": 345165,
+   "file": "blobs/9aa2f624bb219aac890098dc3b6f03cd5caacc0f.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 50,
+     "key": "s050_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "052cca4c38484e40bd0a598717bc9305a86609cd",
+   "w": 1934,
+   "h": 878,
+   "bytes": 493731,
+   "file": "blobs/052cca4c38484e40bd0a598717bc9305a86609cd.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 51,
+     "key": "s051_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "e08bb5fc94a663801700378f0276edf22aa9090e",
+   "w": 1696,
+   "h": 924,
+   "bytes": 946057,
+   "file": "blobs/e08bb5fc94a663801700378f0276edf22aa9090e.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 52,
+     "key": "s052_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "a90b9ba503f12e4f49c75557ebd8aaaebc51b027",
+   "w": 1934,
+   "h": 784,
+   "bytes": 756089,
+   "file": "blobs/a90b9ba503f12e4f49c75557ebd8aaaebc51b027.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 53,
+     "key": "s053_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "b53aa259b61e7f53d69442c1f89de01dfa70559c",
+   "w": 1778,
+   "h": 768,
+   "bytes": 237907,
+   "file": "blobs/b53aa259b61e7f53d69442c1f89de01dfa70559c.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 54,
+     "key": "s054_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "fb564d4a55bdaccf1626d0996d792ae5188d426e",
+   "w": 1684,
+   "h": 1016,
+   "bytes": 409169,
+   "file": "blobs/fb564d4a55bdaccf1626d0996d792ae5188d426e.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 55,
+     "key": "s055_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "5066e303400be561184093f8720264cdd287b413",
+   "w": 1802,
+   "h": 1012,
+   "bytes": 299952,
+   "file": "blobs/5066e303400be561184093f8720264cdd287b413.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 56,
+     "key": "s056_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "ae24c40945f58cbe1a4713025d23ba7f1e034141",
+   "w": 1804,
+   "h": 930,
+   "bytes": 206697,
+   "file": "blobs/ae24c40945f58cbe1a4713025d23ba7f1e034141.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 57,
+     "key": "s057_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "962e1773030682ab86bf87bc191cbde31e37e159",
+   "w": 1792,
+   "h": 1114,
+   "bytes": 229597,
+   "file": "blobs/962e1773030682ab86bf87bc191cbde31e37e159.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 58,
+     "key": "s058_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "ac7e0f4e4298fcb07681719edc7a3534e271e96c",
+   "w": 1722,
+   "h": 672,
+   "bytes": 193807,
+   "file": "blobs/ac7e0f4e4298fcb07681719edc7a3534e271e96c.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 58,
+     "key": "s058_2",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "83df7d7c588d1c6562ecf5ec216f8f8c2d22c4b9",
+   "w": 1696,
+   "h": 1006,
+   "bytes": 303460,
+   "file": "blobs/83df7d7c588d1c6562ecf5ec216f8f8c2d22c4b9.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 59,
+     "key": "s059_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "9d7c05c0723c934ee075cef099589a75ef05e156",
+   "w": 1434,
+   "h": 1114,
+   "bytes": 179411,
+   "file": "blobs/9d7c05c0723c934ee075cef099589a75ef05e156.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 60,
+     "key": "s060_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "b150712ebb3046b965845d48a0c78380cc11b30a",
+   "w": 1716,
+   "h": 1072,
+   "bytes": 603541,
+   "file": "blobs/b150712ebb3046b965845d48a0c78380cc11b30a.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 61,
+     "key": "s061_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "9925a957b6a282fe57c7c6183398dd9855a372b2",
+   "w": 1434,
+   "h": 1114,
+   "bytes": 194044,
+   "file": "blobs/9925a957b6a282fe57c7c6183398dd9855a372b2.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 62,
+     "key": "s062_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "ccdbfdb293304b3fc133454af041b372589c24fd",
+   "w": 424,
+   "h": 426,
+   "bytes": 149519,
+   "file": "blobs/ccdbfdb293304b3fc133454af041b372589c24fd.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 63,
+     "key": "s063_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "3ed977ecb44ad5b749e402959a97b02684eff5fe",
+   "w": 1684,
+   "h": 878,
+   "bytes": 129772,
+   "file": "blobs/3ed977ecb44ad5b749e402959a97b02684eff5fe.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 63,
+     "key": "s063_2",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "ab27e36af476bd380ddb063645285dc05190d6bf",
+   "w": 1754,
+   "h": 1114,
+   "bytes": 1380825,
+   "file": "blobs/ab27e36af476bd380ddb063645285dc05190d6bf.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 64,
+     "key": "s064_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "8234afbfaf68b2cbf1866ba3abab0024554df79d",
+   "w": 1726,
+   "h": 1066,
+   "bytes": 271350,
+   "file": "blobs/8234afbfaf68b2cbf1866ba3abab0024554df79d.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 65,
+     "key": "s065_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "868eae5b7587300f3424e2a697153cfafa19e5e7",
+   "w": 1522,
+   "h": 962,
+   "bytes": 169653,
+   "file": "blobs/868eae5b7587300f3424e2a697153cfafa19e5e7.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 66,
+     "key": "s066_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "46467de5aea6d09b35ceaf1b164f14da618a0be8",
+   "w": 1792,
+   "h": 898,
+   "bytes": 205646,
+   "file": "blobs/46467de5aea6d09b35ceaf1b164f14da618a0be8.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 67,
+     "key": "s067_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "eeaad937dcc46579d6ac77d8e9c5cc554f24b134",
+   "w": 1728,
+   "h": 962,
+   "bytes": 455653,
+   "file": "blobs/eeaad937dcc46579d6ac77d8e9c5cc554f24b134.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 68,
+     "key": "s068_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "cc106407df7fa2108fa177748ebdc67ae04f7c9c",
+   "w": 1934,
+   "h": 880,
+   "bytes": 332532,
+   "file": "blobs/cc106407df7fa2108fa177748ebdc67ae04f7c9c.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 69,
+     "key": "s069_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "2e2784f81fbfca0e94d6a5e15a0bd66a69c4f496",
+   "w": 230,
+   "h": 201,
+   "bytes": 50068,
+   "file": "blobs/2e2784f81fbfca0e94d6a5e15a0bd66a69c4f496.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 69,
+     "key": "s069_2",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "08b20fa051037dee5bfa83cbcb7ca4f4e288ecc9",
+   "w": 1934,
+   "h": 1114,
+   "bytes": 1561182,
+   "file": "blobs/08b20fa051037dee5bfa83cbcb7ca4f4e288ecc9.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 70,
+     "key": "s070_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "40064b979665de643cc5ecd54d03b4c216831399",
+   "w": 1934,
+   "h": 878,
+   "bytes": 317844,
+   "file": "blobs/40064b979665de643cc5ecd54d03b4c216831399.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 71,
+     "key": "s071_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "4bbe26470e89c9ed1b0a3a752831423e455f2b87",
+   "w": 1912,
+   "h": 1000,
+   "bytes": 229853,
+   "file": "blobs/4bbe26470e89c9ed1b0a3a752831423e455f2b87.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 72,
+     "key": "s072_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "8069aefc00746e820e060ee876ae29bb7c74cc5b",
+   "w": 1696,
+   "h": 1006,
+   "bytes": 331754,
+   "file": "blobs/8069aefc00746e820e060ee876ae29bb7c74cc5b.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 73,
+     "key": "s073_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "a53a5a47df8277946f05ee42a4b48d9790f2de72",
+   "w": 1684,
+   "h": 966,
+   "bytes": 257807,
+   "file": "blobs/a53a5a47df8277946f05ee42a4b48d9790f2de72.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 74,
+     "key": "s074_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "f566c14f245fb78ead0e54b10cfe2132ca55f134",
+   "w": 1934,
+   "h": 980,
+   "bytes": 1326838,
+   "file": "blobs/f566c14f245fb78ead0e54b10cfe2132ca55f134.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 75,
+     "key": "s075_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "192f3692300db1a9bbca56b0ecbefcc8d01266be",
+   "w": 1690,
+   "h": 1040,
+   "bytes": 270897,
+   "file": "blobs/192f3692300db1a9bbca56b0ecbefcc8d01266be.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 76,
+     "key": "s076_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "15dfaffdb94ad3fb91bbc63913d86a4ea8699165",
+   "w": 1934,
+   "h": 878,
+   "bytes": 802883,
+   "file": "blobs/15dfaffdb94ad3fb91bbc63913d86a4ea8699165.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 77,
+     "key": "s077_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "979f0c77bc2af0ac399b6c863179c390b6ef30bb",
+   "w": 960,
+   "h": 540,
+   "bytes": 78899,
+   "file": "blobs/979f0c77bc2af0ac399b6c863179c390b6ef30bb.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 78,
+     "key": "s078_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "751c7aa2d35ceef77fe048489734237d913f76b5",
+   "w": 960,
+   "h": 540,
+   "bytes": 153716,
+   "file": "blobs/751c7aa2d35ceef77fe048489734237d913f76b5.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 79,
+     "key": "s079_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "d216d14cbb85ff1ee1cc9459422143883b5dc2f5",
+   "w": 960,
+   "h": 540,
+   "bytes": 107853,
+   "file": "blobs/d216d14cbb85ff1ee1cc9459422143883b5dc2f5.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 80,
+     "key": "s080_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "63ea59f3d48c58a1efdff38603325ac303069f5a",
+   "w": 960,
+   "h": 540,
+   "bytes": 181183,
+   "file": "blobs/63ea59f3d48c58a1efdff38603325ac303069f5a.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 81,
+     "key": "s081_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "5deed3404f46fe7b7c164561a686da8caec6ec66",
+   "w": 960,
+   "h": 540,
+   "bytes": 120719,
+   "file": "blobs/5deed3404f46fe7b7c164561a686da8caec6ec66.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 82,
+     "key": "s082_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "db367cad99f42e65e8dd1a7cdfc4053293ba9d37",
+   "w": 960,
+   "h": 540,
+   "bytes": 127324,
+   "file": "blobs/db367cad99f42e65e8dd1a7cdfc4053293ba9d37.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 83,
+     "key": "s083_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "40141e20a5ab766869aae082499d92e5f2a997b6",
+   "w": 960,
+   "h": 540,
+   "bytes": 72942,
+   "file": "blobs/40141e20a5ab766869aae082499d92e5f2a997b6.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 84,
+     "key": "s084_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "99a3023ce9a3ad62b778244ce78419e3e57411cb",
+   "w": 960,
+   "h": 540,
+   "bytes": 167971,
+   "file": "blobs/99a3023ce9a3ad62b778244ce78419e3e57411cb.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 85,
+     "key": "s085_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "aed3d8b25923be4c84b42633e67be043265e67f9",
+   "w": 960,
+   "h": 540,
+   "bytes": 141442,
+   "file": "blobs/aed3d8b25923be4c84b42633e67be043265e67f9.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 86,
+     "key": "s086_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "3d98d0b9fa3142333653353b39c39635e8ded006",
+   "w": 960,
+   "h": 540,
+   "bytes": 183665,
+   "file": "blobs/3d98d0b9fa3142333653353b39c39635e8ded006.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 87,
+     "key": "s087_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "f2df12e73534fa16ed22166319568a541771da49",
+   "w": 960,
+   "h": 540,
+   "bytes": 176784,
+   "file": "blobs/f2df12e73534fa16ed22166319568a541771da49.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 88,
+     "key": "s088_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "1f4e88a36f1018185b238771a2fc7835289e41d5",
+   "w": 960,
+   "h": 540,
+   "bytes": 76554,
+   "file": "blobs/1f4e88a36f1018185b238771a2fc7835289e41d5.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 89,
+     "key": "s089_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "7e537e625e0e277aa0fcb8dcb61732ecac3b509e",
+   "w": 960,
+   "h": 540,
+   "bytes": 133089,
+   "file": "blobs/7e537e625e0e277aa0fcb8dcb61732ecac3b509e.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 90,
+     "key": "s090_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "eea4ebaba835ede2948b24cd3c27fb30b9306891",
+   "w": 960,
+   "h": 540,
+   "bytes": 171581,
+   "file": "blobs/eea4ebaba835ede2948b24cd3c27fb30b9306891.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 91,
+     "key": "s091_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "8537aafb5aa35a475e8036604e2059a35411b20d",
+   "w": 960,
+   "h": 540,
+   "bytes": 169293,
+   "file": "blobs/8537aafb5aa35a475e8036604e2059a35411b20d.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 92,
+     "key": "s092_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "b0db19ea03f7609e4ab02dd1b3519562626972fe",
+   "w": 960,
+   "h": 540,
+   "bytes": 134604,
+   "file": "blobs/b0db19ea03f7609e4ab02dd1b3519562626972fe.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 93,
+     "key": "s093_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "0dcd11e565573292d69d3d95325598abce533cdd",
+   "w": 960,
+   "h": 540,
+   "bytes": 168614,
+   "file": "blobs/0dcd11e565573292d69d3d95325598abce533cdd.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 94,
+     "key": "s094_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "e210c38d32f7588a4c65ed2cc4d7463824cafb72",
+   "w": 960,
+   "h": 540,
+   "bytes": 263008,
+   "file": "blobs/e210c38d32f7588a4c65ed2cc4d7463824cafb72.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 95,
+     "key": "s095_1",
+     "slide_chars": 0
+    }
+   ]
+  },
+  {
+   "sha": "a89f49346e70dade82e0c0a43eb13f4a1439e4d6",
+   "w": 960,
+   "h": 540,
+   "bytes": 292638,
+   "file": "blobs/a89f49346e70dade82e0c0a43eb13f4a1439e4d6.png",
+   "occurrences": [
+    {
+     "stem": "第二章 网络营销-1",
+     "slide": 96,
+     "key": "s096_1",
+     "slide_chars": 0
+    }
+   ]
+  }
+ ]
+}

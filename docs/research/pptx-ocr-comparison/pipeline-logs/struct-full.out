@@ -1,0 +1,300 @@
+{
+  "targets": 15,
+  "apply": true,
+  "elapsed_sec": 3974.5,
+  "files": {
+    "第一章 电子商务安全.md": {
+      "stats": {
+        "struct": {
+          "pages": 130,
+          "structured": 119,
+          "cached": 0,
+          "already": 0,
+          "rejected": 10,
+          "failed": 1,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "too_short": 2,
+            "number_lost": 8
+          }
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第三章 新商业-微信&微博营销.md": {
+      "stats": {
+        "struct": {
+          "pages": 108,
+          "structured": 102,
+          "cached": 0,
+          "already": 1,
+          "rejected": 6,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 5,
+            "too_short": 1
+          }
+        },
+        "outline": "rejected:missing_page_range:- 一、电子商务 E-business"
+      },
+      "changed": true
+    },
+    "第二章 电子商务模式.md": {
+      "stats": {
+        "struct": {
+          "pages": 110,
+          "structured": 100,
+          "cached": 1,
+          "already": 2,
+          "rejected": 9,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 7,
+            "too_short": 2
+          }
+        },
+        "outline": "rejected:page_uncovered:109!=110"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-1.md": {
+      "stats": {
+        "struct": {
+          "pages": 102,
+          "structured": 81,
+          "cached": 1,
+          "already": 2,
+          "rejected": 19,
+          "failed": 1,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "too_short": 6,
+            "number_lost": 13
+          }
+        },
+        "outline": "rejected:page_uncovered:97!=102"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-2.md": {
+      "stats": {
+        "struct": {
+          "pages": 57,
+          "structured": 47,
+          "cached": 1,
+          "already": 3,
+          "rejected": 9,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 8,
+            "too_short": 1
+          }
+        },
+        "outline": "rejected:page_uncovered:51!=57"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-3.md": {
+      "stats": {
+        "struct": {
+          "pages": 48,
+          "structured": 36,
+          "cached": 1,
+          "already": 0,
+          "rejected": 11,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 11
+          }
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-4.md": {
+      "stats": {
+        "struct": {
+          "pages": 45,
+          "structured": 37,
+          "cached": 1,
+          "already": 0,
+          "rejected": 7,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 7
+          }
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-5.md": {
+      "stats": {
+        "struct": {
+          "pages": 99,
+          "structured": 93,
+          "cached": 1,
+          "already": 4,
+          "rejected": 5,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 5
+          }
+        },
+        "outline": "rejected:page_gap:5!=4"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-6.md": {
+      "stats": {
+        "struct": {
+          "pages": 67,
+          "structured": 53,
+          "cached": 1,
+          "already": 1,
+          "rejected": 13,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 13
+          }
+        },
+        "outline": "rejected:page_gap:16!=22"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-7.md": {
+      "stats": {
+        "struct": {
+          "pages": 50,
+          "structured": 38,
+          "cached": 1,
+          "already": 1,
+          "rejected": 11,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 10,
+            "too_short": 1
+          }
+        },
+        "outline": "rejected:page_gap:6!=18"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-8.md": {
+      "stats": {
+        "struct": {
+          "pages": 105,
+          "structured": 88,
+          "cached": 1,
+          "already": 1,
+          "rejected": 16,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 16
+          }
+        },
+        "outline": "rejected:page_gap:9!=8"
+      },
+      "changed": true
+    },
+    "第五章 跨境电子商务-1.md": {
+      "stats": {
+        "struct": {
+          "pages": 97,
+          "structured": 81,
+          "cached": 1,
+          "already": 0,
+          "rejected": 14,
+          "failed": 1,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 14
+          }
+        },
+        "outline": "rejected:page_gap:3!=1"
+      },
+      "changed": true
+    },
+    "第五章 跨境电子商务-2.md": {
+      "stats": {
+        "struct": {
+          "pages": 73,
+          "structured": 60,
+          "cached": 1,
+          "already": 2,
+          "rejected": 12,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 11,
+            "mermaid_dropped": 1
+          }
+        },
+        "outline": "rejected:page_gap:25!=26"
+      },
+      "changed": true
+    },
+    "第五章 跨境电子商务-3.md": {
+      "stats": {
+        "struct": {
+          "pages": 42,
+          "structured": 39,
+          "cached": 1,
+          "already": 0,
+          "rejected": 2,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 2
+          }
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第四章 新技术与传统产业.md": {
+      "stats": {
+        "struct": {
+          "pages": 79,
+          "structured": 73,
+          "cached": 1,
+          "already": 0,
+          "rejected": 5,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "reject_reasons": {
+            "number_lost": 3,
+            "too_short": 2
+          }
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    }
+  }
+}

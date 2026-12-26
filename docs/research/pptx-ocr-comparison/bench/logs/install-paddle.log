@@ -1,0 +1,27 @@
+Downloading pandas (11.8MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading hf-xet (4.2MiB)
+Downloading cryptography (4.7MiB)
+Downloading pycryptodome (3.5MiB)
+Downloading aiohttp (1.8MiB)
+Downloading pypdfium2 (3.9MiB)
+Downloading opencv-contrib-python (65.5MiB)
+Downloading numpy (16.1MiB)
+Downloading modelscope (5.8MiB)
+Downloading paddlex (2.5MiB)
+Downloading chardet (1.8MiB)
+ Downloaded chardet
+ Downloaded aiohttp
+ Downloaded pydantic-core
+ Downloaded paddlex
+ Downloaded pycryptodome
+ Downloaded pypdfium2
+ Downloaded hf-xet
+ Downloaded cryptography
+ Downloaded modelscope
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded opencv-contrib-python
+Installed 64 packages in 539ms
+paddleocr ok 3.8.0 3.11.15 (main, Jun 23 2026, 15:19:43) [Clang 22.1.3 ]
+EXIT=0

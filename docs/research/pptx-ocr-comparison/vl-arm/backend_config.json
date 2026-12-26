@@ -1,0 +1,7 @@
+{
+  "gpu-memory-utilization": 0.7,
+  "kv-cache-memory-bytes": 2147483648,
+  "max-model-len": 8192,
+  "max-num-batched-tokens": 16384,
+  "api-server-count": 1
+}

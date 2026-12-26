@@ -1,0 +1,97 @@
+{
+  "targets": 15,
+  "apply": true,
+  "elapsed_sec": 129.6,
+  "files": {
+    "第一章 电子商务安全.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": false
+    },
+    "第三章 新商业-微信&微博营销.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": false
+    },
+    "第二章 电子商务模式.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": false
+    },
+    "第二章 网络营销-1.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": false
+    },
+    "第二章 网络营销-2.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": false
+    },
+    "第二章 网络营销-3.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": false
+    },
+    "第二章 网络营销-4.md": {
+      "stats": {
+        "outline": "ok_lenient:page_gap:3!=2"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-5.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": false
+    },
+    "第二章 网络营销-6.md": {
+      "stats": {
+        "outline": "ok_lenient:page_uncovered:1!=67"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-7.md": {
+      "stats": {
+        "outline": "ok_lenient:page_gap:45!=43"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-8.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第五章 跨境电子商务-1.md": {
+      "stats": {
+        "outline": "ok_lenient:page_uncovered:7!=97"
+      },
+      "changed": true
+    },
+    "第五章 跨境电子商务-2.md": {
+      "stats": {
+        "outline": "ok_lenient:page_gap:3!=2"
+      },
+      "changed": true
+    },
+    "第五章 跨境电子商务-3.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": false
+    },
+    "第四章 新技术与传统产业.md": {
+      "stats": {
+        "outline": "ok"
+      },
+      "changed": false
+    }
+  }
+}

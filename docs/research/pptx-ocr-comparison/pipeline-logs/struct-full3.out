@@ -1,0 +1,342 @@
+{
+  "targets": 15,
+  "apply": true,
+  "elapsed_sec": 755.9,
+  "files": {
+    "第一章 电子商务安全.md": {
+      "stats": {
+        "struct": {
+          "pages": 130,
+          "structured": 0,
+          "cached": 0,
+          "already": 124,
+          "normalized": 1,
+          "rejected": 4,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 1,
+          "reject_reasons": {
+            "too_short": 1,
+            "number_lost": 3
+          },
+          "errors": []
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第三章 新商业-微信&微博营销.md": {
+      "stats": {
+        "struct": {
+          "pages": 108,
+          "structured": 2,
+          "cached": 0,
+          "already": 104,
+          "normalized": 1,
+          "rejected": 1,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 1
+          },
+          "errors": []
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第二章 电子商务模式.md": {
+      "stats": {
+        "struct": {
+          "pages": 110,
+          "structured": 0,
+          "cached": 0,
+          "already": 102,
+          "normalized": 1,
+          "rejected": 7,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 7
+          },
+          "errors": []
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-1.md": {
+      "stats": {
+        "struct": {
+          "pages": 102,
+          "structured": 8,
+          "cached": 0,
+          "already": 85,
+          "normalized": 1,
+          "rejected": 7,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 1,
+          "reject_reasons": {
+            "too_short": 5,
+            "number_lost": 2
+          },
+          "errors": []
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-2.md": {
+      "stats": {
+        "struct": {
+          "pages": 57,
+          "structured": 0,
+          "cached": 0,
+          "already": 53,
+          "normalized": 1,
+          "rejected": 3,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 2,
+            "too_short": 1
+          },
+          "errors": []
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-3.md": {
+      "stats": {
+        "struct": {
+          "pages": 48,
+          "structured": 4,
+          "cached": 0,
+          "already": 41,
+          "normalized": 2,
+          "rejected": 1,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 1
+          },
+          "errors": []
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-4.md": {
+      "stats": {
+        "struct": {
+          "pages": 45,
+          "structured": 0,
+          "cached": 0,
+          "already": 38,
+          "normalized": 2,
+          "rejected": 5,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 5
+          },
+          "errors": []
+        },
+        "outline": "rejected:page_gap:3!=2"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-5.md": {
+      "stats": {
+        "struct": {
+          "pages": 99,
+          "structured": 0,
+          "cached": 0,
+          "already": 89,
+          "normalized": 6,
+          "rejected": 4,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 4
+          },
+          "errors": []
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-6.md": {
+      "stats": {
+        "struct": {
+          "pages": 67,
+          "structured": 9,
+          "cached": 0,
+          "already": 53,
+          "normalized": 1,
+          "rejected": 4,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 4
+          },
+          "errors": []
+        },
+        "outline": "rejected:page_uncovered:1!=67"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-7.md": {
+      "stats": {
+        "struct": {
+          "pages": 50,
+          "structured": 0,
+          "cached": 0,
+          "already": 43,
+          "normalized": 1,
+          "rejected": 6,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 6
+          },
+          "errors": []
+        },
+        "outline": "rejected:page_gap:35!=26"
+      },
+      "changed": true
+    },
+    "第二章 网络营销-8.md": {
+      "stats": {
+        "struct": {
+          "pages": 105,
+          "structured": 8,
+          "cached": 0,
+          "already": 88,
+          "normalized": 6,
+          "rejected": 3,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 3
+          },
+          "errors": []
+        },
+        "outline": "rejected:page_gap:3!=2"
+      },
+      "changed": true
+    },
+    "第五章 跨境电子商务-1.md": {
+      "stats": {
+        "struct": {
+          "pages": 97,
+          "structured": 10,
+          "cached": 0,
+          "already": 83,
+          "normalized": 0,
+          "rejected": 3,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 1,
+          "reject_reasons": {
+            "number_lost": 3
+          },
+          "errors": []
+        },
+        "outline": "rejected:page_uncovered:7!=97"
+      },
+      "changed": true
+    },
+    "第五章 跨境电子商务-2.md": {
+      "stats": {
+        "struct": {
+          "pages": 73,
+          "structured": 6,
+          "cached": 0,
+          "already": 62,
+          "normalized": 0,
+          "rejected": 5,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 4,
+            "mermaid_dropped": 1
+          },
+          "errors": []
+        },
+        "outline": "rejected:too_deep:- 1. 海外仓选址原则（page 21"
+      },
+      "changed": true
+    },
+    "第五章 跨境电子商务-3.md": {
+      "stats": {
+        "struct": {
+          "pages": 42,
+          "structured": 1,
+          "cached": 0,
+          "already": 39,
+          "normalized": 1,
+          "rejected": 1,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 1
+          },
+          "errors": []
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    },
+    "第四章 新技术与传统产业.md": {
+      "stats": {
+        "struct": {
+          "pages": 79,
+          "structured": 1,
+          "cached": 0,
+          "already": 75,
+          "normalized": 0,
+          "rejected": 3,
+          "failed": 0,
+          "skipped_image_only": 0,
+          "skipped_empty": 0,
+          "skipped_trivial": 0,
+          "reject_reasons": {
+            "number_lost": 1,
+            "too_short": 2
+          },
+          "errors": []
+        },
+        "outline": "ok"
+      },
+      "changed": true
+    }
+  }
+}

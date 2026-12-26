@@ -1,0 +1,31 @@
+[32mCreating model: ('PP-OCRv5_mobile_det', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/vasant/.paddlex/official_models/PP-OCRv5_mobile_det`.[0m
+/home/vasant/.cache/uv/archive-v0/KGiO9_GR1RdneHJF/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-OCRv5_server_rec', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/vasant/.paddlex/official_models/PP-OCRv5_server_rec`.[0m
+10/234
+20/234
+30/234
+40/234
+50/234
+60/234
+70/234
+80/234
+90/234
+100/234
+110/234
+120/234
+130/234
+140/234
+150/234
+160/234
+170/234
+180/234
+190/234
+200/234
+210/234
+220/234
+230/234
+234/234
+done 234 cache ocr_cache.ppocrv5_server.json

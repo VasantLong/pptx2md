@@ -31,6 +31,10 @@ bash test/check.test.sh
 
 样本：第一章 电子商务安全 + 第二章 网络营销-1，共 234 张唯一图。对照方案：RapidOCR（PP-OCRv4）、PP-OCRv5、PaddleOCR-VL 1.8、docling、MinerU、marker；结论与数据表入口见 [docs/research/pptx-ocr-comparison/README.md](docs/research/pptx-ocr-comparison/README.md)。
 
+## License
+
+[MIT](LICENSE)
+
 ## 来源
 
 初始内容取自 `course-docs` 仓的 `tools/pptx2md/`、`test/`、`docs/research/pptx-ocr-comparison/`、`docs/adr/` 与相关文档；课件产物与源 PPTX 不在本仓。

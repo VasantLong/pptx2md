@@ -24,9 +24,13 @@ Single-context repo (this one):
 │   ├── 0001-hybrid-pptx-to-markdown-pipeline.md
 │   ├── 0002-page-heading-and-toc.md
 │   └── 0003-exam-page-refs-wikilinks.md
-├── tools/pptx2md/
-└── A07电子商务/
+├── docs/research/pptx-ocr-comparison/   # OCR / 文档解析对照归档
+├── scripts/                             # 产物闸门 check.sh 等
+├── test/                                # 契约测试
+└── tools/pptx2md/                       # 管线脚本、报告与缓存
 ```
+
+课件产物与源 PPTX 在消费仓（如 `course-docs` 的 `A07电子商务/`），不在本仓。
 
 ## Use the glossary's vocabulary
 

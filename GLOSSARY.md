@@ -1,6 +1,6 @@
-# course-docs 术语表（GLOSSARY）
+# pptx2md 术语表（GLOSSARY）
 
-本仓库维护个人课程复习资料：A07 电子商务课件由 `tools/pptx2md/` 管线从 PPTX 转成 Markdown，另有考点集与真题。本文件只定义术语，不含实现规格（管线口径见 `tools/pptx2md/README.md`）。
+本仓是截图型 PPTX 课件转 Markdown 的独立管线仓（2026-12-26 从 `course-docs` 抽出）。本文件只定义管线与其产物契约（课件 Markdown、考点集、真题等）的术语，不含实现规格（管线口径见 `tools/pptx2md/README.md`）。发布侧「上传副本 / 站点目录」口径见 `docs/adr/0002-page-heading-and-toc.md`。
 
 ## Language
 
@@ -17,7 +17,7 @@ _Avoid_：`## 第 N 页`、slide、h5 页标题
 _Avoid_：目录、TOC
 
 **考点集（Exam guide）**：
-`考点集中复习与论述题.md`：跨课件的考点汇总与论述题框架，含 `## 课件索引`，也是本仓页码引用的唯一来源文件。
+`考点集中复习与论述题.md`：跨课件的考点汇总与论述题框架，含 `## 课件索引`，也是页码引用的唯一来源文件。
 _Avoid_：复习说明、考点整理
 
 **真题（Question bank）**：
@@ -35,10 +35,6 @@ _Avoid_：链接、引用（泛指）
 **孤儿图（Orphan image）**：
 `images/` 下未被任何 md 引用的图片，手删 md 图文后产生，由 `prune_images.py` 清理。
 _Avoid_：无用图片、残留图
-
-**上传副本（Upload copy）**：
-从本仓拷到 minihub notes 站发布的那一份；站点侧调整（如课件条目 frontmatter `enableToc: false`）只写在副本，不回写源文件。
-_Avoid_：发布稿、导出、export
 
 **管线阶段（Pipeline stage）**：
 课件转换的固定流程：转换（抽框 + OCR + VL）→ 输出净化 → 文本结构化/大纲 → 考点标注 → 链接转换与孤儿图清理。
